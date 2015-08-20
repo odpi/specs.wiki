@@ -1,1 +1,1 @@
-Moved to https://github.com/aw-altiscale/specs/ODP-Runtime.md
+Moved to https://github.com/opendataplatform/specs/blob/master/ODP-Runtime.md
