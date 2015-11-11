@@ -60,4 +60,7 @@ In order to expose the Application's collected metrics via the Ambari API, metri
 ## Views
 How does an application submit a view for Ambari to host?  What languages and tools are supported?
 
+# Related JIRAs
+* https://issues.apache.org/jira/browse/AMBARI-12885 [dynamic stack extensions]
+
 # Glossary
