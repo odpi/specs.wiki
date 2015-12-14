@@ -32,10 +32,12 @@ Dependecies of which Application should be started in which order is specified v
 
 An Application MAY provide custom logic for determining and exposing QuickLinks, which are hyperlinks to the Application's Web UIs/JMX, etc, if any.
 
-## Upgrades
+## Upgrades and side-by-side installs
 What do applications need to do to support static upgrades?  Rolling upgrades? (This is upgrade of the stack, not the application as Ambari does not support that yet.)
 
 Do all vendors need to support rolling upgrades (of their stack, not applications)?
+
+Shall ODPi push for standardizing around things like alternatives for managing side-by-side installations or do we bite the bullet and invest in our own mechanism?
 
 ## Security
 Are vendors required to support Kerberos?
