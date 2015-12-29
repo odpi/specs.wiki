@@ -14,3 +14,28 @@
 As a quick example: odpi/bigtop odpi-master branch refers to odpi/hadoop odpi-branch-2.7.1 branch, that has all version modifications for ODPi version of Hadoop component (right now only version string changes).
 
 A suggestion has been made to include ODPi stack version number into the branch name to distinguish different release train. I would like to postpone on implementing such a complication, until we see that is really necessary. See <https://jira.odpi.org/browse/ODPI-7> for more details
+
+#####Package naming schema
+
+The native Linux package names need to communicate the following info:
+- name of the component
+- version of the component
+- belonging to an ODPi stack
+- version of the reference implementation release (under discussion)
+
+This translates into a package name, which in case of Hadoop HDFS will look like the following:
+
+    hadoop-hdfs-2.7.1+odpi_1.0-1.noarch.rpm
+
+#####Maven artifacts versioning
+
+Programming artifacts deployed into and used from ODPi public Maven repository should convey the following:
+- version of the artifact, reflecting the version of core component
+- optional number of added modifications or Patch Level (PL>0)
+- the artifact belonging to ODPi stack
+
+In case of Hadoop HDFS, the jar file will look like
+
+    hadoop-hdfs-2.7.1.PL-odpi.jar
+
+See <https://jira.odpi.org/browse/ODPI-3> for more details
