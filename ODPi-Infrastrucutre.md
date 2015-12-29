@@ -2,3 +2,13 @@
 * Continuous Integration: http://build.opendataplatform.org:8080
 * Package Repository: http://repo.opendataplatform.org
 * YUM repo file URL: http://repo.opendataplatform.org/repository/ODP/centos7/2.x/BUILDS/0.9.0.1-55/odpbn.repo
+
+####Effective branching workflow and naming schema
+- each cloned ODPi repo should have a set of odpi-specific branches, prefixed with "odpi-", e.g. for Hadoop repo it will be odpi-branch-2.7.1 to correspond to branch-2.7.1 (needless to say, cloned repos will contain the original set of the branches from the project-proper)
+- odpi-* branches will carry on the context of a branch from project-proper + whatever modifications to be applied and weren't up-streamed
+- ODPi stack BOM should be pointing to either the odpi-release or a particular odpi- dev. branches and be creating the binary artifacts from there. A component build can either use direct git hash to produce the binaries, or utilize the GH archive generating facility. The latter is much faster
+- during a release, odpi-release-X.Y.Z branch will created to carry on for all branding modifications as needed
+
+As a quick example: odpi/bigtop odpi-master branch refers to odpi/hadoop odpi-branch-2.7.1 branch, that has all version modifications for ODPi version of Hadoop component (right now only version string changes)
+
+A suggestion has been made to include ODPi stack version number into the branch name to distinguish different release train. I would like to postpone on implementing such a complication, until we see that is really necessary. See <https://jira.odpi.org/browse/ODPI-7> for more details
