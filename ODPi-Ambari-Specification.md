@@ -64,5 +64,7 @@ How does an application submit a view for Ambari to host?  What languages and to
 
 # Related JIRAs
 * https://issues.apache.org/jira/browse/AMBARI-12885 [dynamic stack extensions]
+* https://jira.odpi.org/browse/ODPI-3
+
 
 # Glossary
