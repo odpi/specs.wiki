@@ -8,7 +8,9 @@
 - odpi-* branches will carry on the context of a branch from project-proper + whatever modifications to be applied and weren't up-streamed
 - ODPi stack BOM should be pointing to either the odpi-release or a particular odpi- dev. branches and be creating the binary artifacts from there. A component build can either use direct git hash to produce the binaries, or utilize the GH archive generating facility. The latter is much faster
 - during a release, odpi-release-X.Y.Z branch will created to carry on for all branding modifications as needed
+- bringing in the changes should be done via standard PRs into odpi-* specific branches
+- keeping the odpi-* specific branches up with their upstream counterparts needs to happen at regular intervals for actively developed branches, and on a need-to-do basis for released ones.
 
-As a quick example: odpi/bigtop odpi-master branch refers to odpi/hadoop odpi-branch-2.7.1 branch, that has all version modifications for ODPi version of Hadoop component (right now only version string changes)
+As a quick example: odpi/bigtop odpi-master branch refers to odpi/hadoop odpi-branch-2.7.1 branch, that has all version modifications for ODPi version of Hadoop component (right now only version string changes).
 
 A suggestion has been made to include ODPi stack version number into the branch name to distinguish different release train. I would like to postpone on implementing such a complication, until we see that is really necessary. See <https://jira.odpi.org/browse/ODPI-7> for more details
