@@ -1,7 +1,7 @@
-* Technical Working Group mailing list: dev@opendataplatform.org
-* Continuous Integration: http://build.opendataplatform.org:8080
-* Package Repository: http://repo.opendataplatform.org
-* YUM repo file URL: http://repo.opendataplatform.org/repository/ODP/centos7/2.x/BUILDS/0.9.0.1-55/odpbn.repo
+* Technical Working Group mailing list: https://lists.odpi.org/mailman3/lists/odpi-technical.lists.odpi.org/
+* Continuous Integration: http://build.odpi.org:8080
+* Package Repository: http://repo.odpi.org
+* YUM repo file URL: http://repo.odpi.org/repository/ODP/centos7/2.x/BUILDS/0.9.0.1-55/odpbn.repo
 
 ####Effective branching workflow and naming schema
 - each cloned ODPi repo should have a set of odpi-specific branches, prefixed with "odpi-", e.g. for Hadoop repo it will be odpi-branch-2.7.1 to correspond to branch-2.7.1 (needless to say, cloned repos will contain the original set of the branches from the project-proper)
