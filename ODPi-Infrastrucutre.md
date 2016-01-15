@@ -15,6 +15,23 @@ As a quick example: odpi/bigtop odpi-master branch refers to odpi/hadoop odpi-br
 
 A suggestion has been made to include ODPi stack version number into the branch name to distinguish different release train. I would like to postpone on implementing such a complication, until we see that is really necessary. See <https://jira.odpi.org/browse/ODPI-7> for more details
 
+##### Working with branches / update-flow
+odpi-specific branches need to stop on top of the corresponding upstream branches, when seems reasonable or required. On the other hand, changes would need to be made to these odpi-specific branches. The following work-flow outlines the process. Recommended way to sync-up odpi-specific branch (ie *odpi-master*) with its upstream counterpart (*master*)
+- sync up *master* of the odpi-specific repo with its upstream origin. It could be done directly without involving GH PR. assuming you have two remotes *origin* for odpi-specific GH repo; and *public* for its upstream
+```
+git fetch origin
+git fetch public
+git checkout -b master public/master
+git push origin HEAD:master
+```
+- fork and create your own clone of odpi-specific repo (*yours*). Then in it
+```
+git checkout -b hotfix-branch odpi-master
+# make and commit you changes
+git push yours HEAD:hotfix-branch
+# Create PR to the *odpi-master* from the new *hotfix-branch* as usual with GH flow.
+```
+
 ####Package naming schema
 
 The native Linux package names need to communicate the following info:
