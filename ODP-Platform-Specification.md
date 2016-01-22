@@ -1,1 +1,0 @@
-Moved to https://github.com/odpi/specs/blob/master/ODPi-Runtime.md
