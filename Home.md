@@ -29,6 +29,8 @@ To do so, you will need to do the following
 * Open a [JIRA ticket](http://jira.odpi.org) for the issue or task you wish to do.
 * Provide a pull request for any code changes.
 
+You can learn more about how to contribute tests at https://github.com/odpi/specs/wiki/Contributing
+
 # Joining the conversation
 
 You can join the conversation by subscribing to the mailing list at:
