@@ -21,15 +21,7 @@ You can view the released assets at [link]
 
 # How to contribute
 
-You can contribute to ODPi by either giving feedback on the spec, or providing tests for validating ODPi compliance.
-
-To do so, you will need to do the following
-
-* Complete the CLA ( either the [Individual CLA](https://identity.linuxfoundation.org/node/142/individual-signup) or the [Corporate CLA](https://identity.linuxfoundation.org/node/142/organization-signup) if contributing on behalf of an organization ).
-* Open a [JIRA ticket](http://jira.odpi.org) for the issue or task you wish to do.
-* Provide a pull request for any code changes.
-
-You can learn more about how to contribute tests at https://github.com/odpi/specs/wiki/Contributing
+You can contribute to ODPi by either giving feedback on the spec, or providing tests for validating ODPi compliance. You can learn more about how to contribute at https://github.com/odpi/specs/wiki/Contributing
 
 # Joining the conversation
 
