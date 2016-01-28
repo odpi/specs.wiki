@@ -19,12 +19,14 @@ Each Approved Software Platform Release from ODPi has the following:
 
 You can view the released assets at [link]
 
-# How to contribute
+# How to participate
 
-You can contribute to ODPi by either giving feedback on the spec, or providing tests for validating ODPi compliance. 
+You can participate in the ODPi efforts by either giving feedback on the spec, or providing tests for validating ODPi compliance. 
 
 * Learn more about how to [give feedback on the spec](https://github.com/odpi/specs/wiki/GiveFeedback)
 * Learn more about how to [contribute tests for validating ODPi compliance](https://github.com/odpi/specs/wiki/Contributing)
+
+ODPi has corporate sponsorship opportunities available if your organization is interested. Contact jmertic@linuxfoundation.org for more information.
 
 # Joining the conversation
 
