@@ -17,7 +17,7 @@ Each Approved Software Platform Release from ODPi has the following:
 * Testing harness for Hadoop distros to use for validating compliance
 * Sandbox which contains a reference implementation of an ODPi compliant Hadoop distribution, for application vendors to test against.
 
-You can view the released assets at [link]
+We have a defined [release process and schedule](https://github.com/odpi/specs/wiki/ReleaseStatus), and [publish all our assets publicly](http://build.odpi.org:8080) for anyone to use.
 
 # How to participate
 
