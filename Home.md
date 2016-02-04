@@ -2,7 +2,7 @@ Welcome to the ODPi wiki! Here you can learn more about the project, what we rel
 
 # What is ODPi?
 
-ODPi is an effort led by the leaders in the Hadoop ecosystem for building a standard specification for Hadoop distros to adhere to. You can learn more about it at http://odpi.org.
+ODPi is an effort led by Hadoop distros, application vendors, and end users in the Hadoop ecosystem for building a standard specification for Hadoop distros to adhere to. You can learn more about it at http://odpi.org.
 
 The ODPi current produces two specifications:
 
