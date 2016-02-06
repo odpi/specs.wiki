@@ -36,13 +36,14 @@ Optional `--info` could be added for higher verbosity.
 If tests log level needs to be changes, it could be done in `bigtop-tests/smoke-tests/logger-test-config/src/main/resources/log4j.properties` file
 
 ## New smoke tests development guide
-This section will be providing the guidance and examples for developers of new reference implementation tests. Either existing test suites can be expanded, or new ones to be added. 
-###Adding new test cases into existing smoke test components. 
-Let's explore how additional test cases might be added to a test suite. As an example let's take a closer look into `bigtop-tests/smoke-tests/hdfs`. At the time of writing the source code of this suite fully resides in the bigtop test artifacts component. The purpose of this component is to provide installable maven artifacts, later executed by other maven integration projects. However, the same source code is reusable for the purpose of cluster smoking. This can be achieved without intermediate creation of maven jars, ie directly from the source code. 
+This section will be providing the guidance and examples for developers of new reference implementation cluster smoke tests. Either existing test suites can be expanded, or new ones be added. 
 
-The first order of business, is to add new test files, so they get discovered by the compiler. Gradle, the build system we are using to manage most of the aspects of the project, has default sets of source, that doesn't have to be explicitly declared. Those are `src/main/groovy`, `src/main/java`, `src/test/groovy`, and `src/test/java`. As long as new source code is put under either of those, you don't need to change anything else. In case you want to put new code into an alternative location, you'll have to update `sourceSet` in `bigtop-tests/smoke-tests/hdfs/build.gradle`. In our case of the smoke tests, you'll need to explicitly add `src/test/groovy` sourceSet, because existing one is overriding the defaults.
+###Adding new test cases into an existing smoke test suite. 
+Let's explore how additional test cases might be added to a test suite. As an example, let's take a closer look into `bigtop-tests/smoke-tests/hdfs`. At the time of writing the source code of this suite fully resides in the bigtop test artifacts component. The approach like this allows to provide installable maven artifacts, runnable at a later time by other maven integration projects. However, the same source code is reusable for the purpose of cluster smoking. This can be achieved without intermediate creation of maven jars, ie directly from the source code. 
 
-Now, let's add new test to check version of running HDFS cluster. It isn't exactly HDFS specific test, but will do for all practical purposes. Let's put the following code into `src/test/groovy/TestHadoopVersion.groovy`
+The first order of business, is to add new test files, so they get discovered by the compiler. Gradle, the build system we are using to manage most of the aspects of the project, has default sets of source, that doesn't have to be explicitly declared. Those are `src/main/groovy`, `src/main/java`, `src/test/groovy`, and `src/test/java`. As long as new source code is put under either of those, you don't need to change anything else. In case you want to put new code into an alternative location, you'll have to update `sourceSet` in `bigtop-tests/smoke-tests/hdfs/build.gradle`. In our case, you'll still need to explicitly add `src/test/groovy` sourceSet, because the one in `build.gradle` overrides the defaults.
+
+Now, let's add new test to check the version of running HDFS cluster. It isn't exactly HDFS specific test, but will do for all practical and demo purposes. Let's put the following code into `src/test/groovy/TestHadoopVersion.groovy`
 ```
 package org.apache.bigtop.itest.hadoop.hdfs
 
@@ -63,20 +64,22 @@ public class HadoopVersion {
   }
 }
 ```
-And one last step is add the new test name to the `def tests_to_include()` list in `build.gradle` file. In the later version of the smoke tests this behavior will be fixed to discover all the tests automatically [BIGTOP-2248](https://issues.apache.org/jira/browse/BIGTOP-2248).
+Add the new test name to the `def tests_to_include()` list in `build.gradle` file. In the later version of the smoke tests this behavior will be fixed to discover all the tests automatically [BIGTOP-2248](https://issues.apache.org/jira/browse/BIGTOP-2248).
 
 Now you can run the tests as described above, and you should see new test case be added to the report.
 
-If you need to add new resources to the test, it could be done in the same way although destination directory would go `src/main/resources` or an alternative location of your choice.
+If you need to add new resources to the test, it could be done in the same way although destination directory will be either `src/main/resources` or a custom one.
 
 ###Adding new smoke test component
-This case is similar albeit a bit more laborious than the last. For 
-
+This case is similar albeit a bit more laborious than the last. New test suite would require 
+- creation of a new directory under `bigtop-tests/smoke-tests` and adding a simple `build.gradle` similar to existing one in hdfs, hcfs or other suites
+- finally, just like was explained above, write new tests
+On the next build execution, new test suite will be automatically discovered and added to the projects of the build, along with all standard tasks and properties.
 
 ## Examples of Spec tests
 
 The examples of how to write spec tests could be found under
-https://github.com/odpi/bigtop/tree/spec-tests/bigtop-tests/spec-tests
+https://github.com/odpi/bigtop/tree/spec-tests/bigtop-tests/spec-test
 Adding new tests is simple and is done via adding new test descriptions to 
 `runtime/src/test/resources/testRuntimeSpecConf.groovy` file. For now spec-tests are under development and aren't available from the main odpi-master branch
 To run spec tests you can follow the already familiar
