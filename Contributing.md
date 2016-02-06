@@ -89,7 +89,8 @@ To run spec tests you can follow the already familiar
 ###Adding new spec tests
 Specification tests have two parts
 - a generic test runner located in `bigtop-tests/spec-tests/runtime/src/test/groovy/org/odpi/specs/runtime/TestSpecsRuntime.groovy` and suitable to run different types of the tests, specified by
-the descriptive DSL `bigtop-tests/spec-tests/runtime/src/test/resources/testRuntimeSpecConf.groovy`
+
+- the descriptive DSL `bigtop-tests/spec-tests/runtime/src/test/resources/testRuntimeSpecConf.groovy`
 The DSL is flexible and easily extendable. There's a few types of tests already supported by the runner, and more could be added as needed.
 
 If a new test case of existing type needs to be added, it is a simple matter of writing the test declaration in the DSL. For new types of tests, both the DSL and the runner code have to be altered. There's a sufficient number of existing spec tests, for a technically savvy reader to quickly learn the ropes and start developing new tests. As a general rule of thumb, I would recommend to write as much of tests logic as possible in the DSL file, and keep the runner code generic, tiny and simple.
