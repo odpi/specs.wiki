@@ -24,7 +24,7 @@ Source code directories are controlled by component's `build.gradle` file via so
 
 ## Tests
 
-Tests could be written in Java, or Groovy. Tests can directly use JUnit APIs and will be correctly executed by the test runner. Optionally, tests could use facilities provided by iTest - Bigtop integration test framework. Among other things, iTest provide very conveninet org.apache.bigtop.itest.shell.Shell API, which adds bash scripting to the set of available languages. Shell class also has the capabilities to change the effective user owning exec'ed shell process. That requires passworless sudo to be configured.
+Tests could be written in Java, or Groovy. Tests can directly use JUnit APIs and will be correctly executed by the test runner. Optionally, tests could use facilities provided by iTest - Bigtop integration test framework. Among other things, iTest provide very convenient org.apache.bigtop.itest.shell.Shell API, which adds bash scripting to the set of available languages. Shell class also has the capabilities to change the effective user owning exec'ed shell process. That requires passworless sudo to be configured.
 
 ## Executing the smoke tests
 
@@ -34,6 +34,44 @@ Tests could be executed from the top-level directory as the following command (i
 ````
 Optional `--info` could be added for higher verbosity.
 If tests log level needs to be changes, it could be done in `bigtop-tests/smoke-tests/logger-test-config/src/main/resources/log4j.properties` file
+
+## New smoke tests development guide
+This section will be providing the guidance and examples for developers of new reference implementation tests. Either existing test suites can be expanded, or new ones to be added. 
+###Adding new test cases into existing smoke test components. 
+Let's explore how additional test cases might be added to a test suite. As an example let's take a closer look into `bigtop-tests/smoke-tests/hdfs`. At the time of writing the source code of this suite fully resides in the bigtop test artifacts component. The purpose of this component is to provide installable maven artifacts, later executed by other maven integration projects. However, the same source code is reusable for the purpose of cluster smoking. This can be achieved without intermediate creation of maven jars, ie directly from the source code. 
+
+The first order of business, is to add new test files, so they get discovered by the compiler. Gradle, the build system we are using to manage most of the aspects of the project, has default sets of source, that doesn't have to be explicitly declared. Those are `src/main/groovy`, `src/main/java`, `src/test/groovy`, and `src/test/java`. As long as new source code is put under either of those, you don't need to change anything else. In case you want to put new code into an alternative location, you'll have to update `sourceSet` in `bigtop-tests/smoke-tests/hdfs/build.gradle`. In our case of the smoke tests, you'll need to explicitly add `src/test/groovy` sourceSet, because existing one is overriding the defaults.
+
+Now, let's add new test to check version of running HDFS cluster. It isn't exactly HDFS specific test, but will do for all practical purposes. Let's put the following code into `src/test/groovy/TestHadoopVersion.groovy`
+```
+package org.apache.bigtop.itest.hadoop.hdfs
+
+import org.junit.Test
+import org.apache.bigtop.itest.shell.Shell
+
+public class HadoopVersion {
+  @Test
+  public void cliVersion () {
+    Shell sh = new Shell()
+    //Just printing out the first line containing Hadoop version
+    println sh.exec("hdfs version").out[0]
+  }
+
+  @Test
+  public void apiVersion () {
+    // TODO this is left as an exercise to the reader
+  }
+}
+```
+And one last step is add the new test name to the `def tests_to_include()` list in `build.gradle` file. In the later version of the smoke tests this behavior will be fixed to discover all the tests automatically [BIGTOP-2248](https://issues.apache.org/jira/browse/BIGTOP-2248).
+
+Now you can run the tests as described above, and you should see new test case be added to the report.
+
+If you need to add new resources to the test, it could be done in the same way although destination directory would go `src/main/resources` or an alternative location of your choice.
+
+###Adding new smoke test component
+This case is similar albeit a bit more laborious than the last. For 
+
 
 ## Examples of Spec tests
 
