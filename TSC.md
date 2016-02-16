@@ -32,3 +32,7 @@ You can join the call using the conference details below.
 
 ## Past meeting notes
 
+* [2015-12-07](tsc_meeting_notes/ODPi TSC Meeting Notes 20151207.docx))
+* [2015-12-17](tsc_meeting_notes/ODPi TSC Meeting Notes 20151217.docx))
+* [2016-01-14](tsc_meeting_notes/ODPi TSC Meeting Notes 20160114.docx))
+* [2015-01-28](tsc_meeting_notes/ODPi TSC Meeting Notes 20160128.docx))
