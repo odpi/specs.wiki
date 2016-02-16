@@ -35,3 +35,11 @@ You can join the conversation by subscribing to the mailing list at:
 https://lists.odpi.org/mailman3/lists/odpi-technical.lists.odpi.org/
 
 Also, join our slack channel at http://odpi.slack.com. You need to email the list above to get an invite to join.
+
+# Governance
+
+The ODPi is managed by the Linux Foundation as a part of it's Collaborative Project program. The technical community is led by a 7 person Technical Steering Committee, while the release management is governed by a cross-functional team represented from the community and members. There are additionally PMCs dedicated to the Operations and Runtime spec for guiding it's development.
+
+You can learn more about these groups at the links below.
+
+* [Technical Steering Committee (TSC)](https://github.com/odpi/specs/wiki/TSC)
