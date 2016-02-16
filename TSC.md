@@ -6,7 +6,7 @@ As defined in the TSC/RT Charter, the Technical Steering Committee (TSC) oversee
 
 * Alan Gates (Hortonworks) - Chairperson
 * Gavin Lu (VMware)
-* Craig Rubenhall (SAS)
+* Craig Rubendall (SAS)
 * Roman Shaposhnik (Pivotal)
 * Scott Gray (IBM)
 * Allen Wittenauer (Altiscale)
