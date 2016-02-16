@@ -1,0 +1,34 @@
+# Technical Steering Committee
+
+As chartered in the TSC/RT Charter, the Technical Steering Committee (TSC) oversees all technical work done in the ODPi. 
+
+## Current membership
+
+* Alan Gates (Hortonworks) - Chairperson
+* Gavin Lu (VMware)
+* Craig Rubenhall (SAS)
+* Roman Shaposhnik (Pivotal)
+* Scott Gray (IBM)
+* Allen Wittenauer (Altiscale)
+* Raj Desai (IBM)
+
+## Meetings
+
+The TSC meets every other Thursday at 1pm US Pacific Time/4pm US Eastern Time. The next meeting is scheduled for **February 25, 2016**
+
+You can join the call using the conference details below.
+
+    Please join my meeting from your computer, tablet or smartphone.
+    https://global.gotomeeting.com/join/778839261
+    
+    You can also dial in using your phone.
+    United States +1 (224) 501-3318
+    
+    Access Code: 778-839-261 
+    
+    More phone numbers
+    China (Toll-free): 4007 160004
+    Germany (Toll-free): 0 800 723 5120
+
+## Past meeting notes
+
