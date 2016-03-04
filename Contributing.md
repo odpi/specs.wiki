@@ -38,6 +38,23 @@ If tests log level needs to be changes, it could be done in `bigtop-tests/smoke-
 ## New smoke tests development guide
 This section will be providing the guidance and examples for developers of new reference implementation cluster smoke tests. Either existing test suites can be expanded, or new ones be added. 
 
+##### Working with branches / update-flow
+odpi-specific branches need to stop on top of the corresponding upstream branches, when seems reasonable or required. On the other hand, changes would need to be made to these odpi-specific branches. The following work-flow outlines the process. Recommended way to sync-up odpi-specific branch (ie *odpi-master*) with its upstream counterpart (*master*)
+- sync up *master* of the odpi-specific repo with its upstream origin. It could be done directly without involving GH PR. assuming you have two remotes *origin* for odpi-specific GH repo; and *public* for its upstream
+```
+git fetch origin
+git fetch public
+git checkout -b master public/master
+git push origin HEAD:master
+```
+- fork and create your own clone of odpi-specific repo (*yours*). Then in it
+```
+git checkout -b hotfix-branch odpi-master
+# make and commit you changes
+git push yours HEAD:hotfix-branch
+# Create PR to the *odpi-master* from the new *hotfix-branch* as usual with GH flow.
+```
+
 ###Adding new test cases into an existing smoke test suite. 
 Let's explore how additional test cases might be added to a test suite. As an example, let's take a closer look into `bigtop-tests/smoke-tests/hdfs`. At the time of writing the source code of this suite fully resides in the bigtop test artifacts component. The approach like this allows to provide installable maven artifacts, runnable at a later time by other maven integration projects. However, the same source code is reusable for the purpose of cluster smoking. This can be achieved without intermediate creation of maven jars, ie directly from the source code. 
 
