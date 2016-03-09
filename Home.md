@@ -15,9 +15,13 @@ Each Approved Software Platform Release from ODPi has the following:
 
 * The final ODPi specs
 * [Testing harness](http://repo.odpi.org/repository/ODPi/1.0/acceptance-tests/) for Hadoop distros to use for validating compliance
-* [Sandbox](http://repo.odpi.org/repository/ODPi/1.0/sandbox/) which contains a reference implementation of an ODPi compliant Hadoop distribution, for application vendors to test against.
+* [Toolset for building an ODPi reference implimentation](https://github.com/odpi/specs/wiki/Build-ODPi-Compliant-Testing-Sandbox) for application vendors to test against.
 
 We have a defined [release process and schedule](https://github.com/odpi/specs/wiki/ReleaseStatus), and [publish all our assets publicly](http://repo.odpi.org/repository/ODPi/) for anyone to use.
+
+# Validating ODPi compliance
+
+Hadoop distributions can learn more about certifying if they are compliant at (https://github.com/odpi/self-certification-reports). Application vendors and end-users can also visit that repo to see which distributions are reporting being ODPi compliant.
 
 # How to participate
 
