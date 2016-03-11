@@ -6,7 +6,7 @@ As part of the governance documents and structure, the Board of Directors of the
 * Approving a software release
 * Approving a new PMC to be added
 
-The RT additional has worked to provide additional clarity and process for ensuring the requirements set forth in the Core Procedures Policy are fulfilled. This document outlines both the governance requirements as well as how the RT operationally manages them.
+The RT (Release Team) additional has worked to provide additional clarity and process for ensuring the requirements set forth in the Core Procedures Policy are fulfilled. This document outlines both the governance requirements as well as how the RT operationally manages them.
 
 ## Defining a software release
 
@@ -14,21 +14,36 @@ The RT is tasked with defining a software release. Any ODPi member can provide i
 
 1. RT provides notices to the members of an upcoming release	
 
-At the beginning of a release cycle, the RT Chairperson will email the odpi-members@ list indicating that the next release planning is beginning. The RT Chairperson will specifically be asking for feedback on any new projects that should be included. 
+   At the beginning of a release cycle, the RT Chairperson will email the odpi-members@ list 
+   indicating that the next release planning is beginning. The RT Chairperson will specifically
+   be asking for feedback on any new projects that should be included.
 
-The RT requests that any new changes be submitted via JIRA using the procedure outlined at https://github.com/odpi/specs/wiki/GiveFeedback#providing-proposed-changes-to-the-spec. Members have 10 days from the send date of the email from the RT Chairperson to provide feedback that is ensured to be considered in the planning cycle for the next release.
+2. Requests for changes to the next specification may be submitted via [ODPi JIRA](https://jira.odpi.org/)
+
+   The RT requests that any new changes be submitted via JIRA using the procedure outlined 
+   at https://github.com/odpi/specs/wiki/GiveFeedback#providing-proposed-changes-to-the-spec. 
+   
+   Submission of new requests for the addition of new components are encouraged to include 
+   detailed justification for it's inclusion (e.g. challenges that are faced today, how the
+   inclusion into the specification will solve these challenges, etc.)
+
+   Members have 10 days from the send date of the email from the RT Chairperson to provide 
+   feedback that is ensured to be considered in the planning cycle for the next release.
 
 2. RT consolidates member lists into a single “ODPi Prioritized Backlog List”  
 
-This list will be published on GitHub at [....]. Prioritization will be determined by the number of member requests.
+   This list will be published on GitHub at [....]. Prioritization will be determined by the
+   number of member requests.
 
 3. RT asks members to vote on the project changes for the release
 
-RT Chairperson will email the membership with a final determination of which projects and versions to add/remove/change in the upcoming ODPi Approved Platform Software Release. Simple majority vote by class, with a quorum defined as 2/3 Platinums, 1/2 Golds, 15% Silvers.
+   RT Chairperson will email the membership with a final determination of which projects 
+   and versions to add/remove/change in the upcoming ODPi Approved Platform Software Release. 
+   Simple majority vote by class, with a quorum defined as 2/3 Platinums, 1/2 Golds, 15% Silvers.
 
 ## Development process
 
-The RT commissions the TSC to manage the development of the Approved Platform Software Release. Generally, this will have 4 phases.
+The RT commissions the TSC (Technical Steering Committee) to manage the development of the Approved Platform Software Release. Generally, this will have 4 phases.
 
 ### Writing the spec
 
