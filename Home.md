@@ -14,8 +14,8 @@ The ODPi current produces two specifications:
 Each Approved Software Platform Release from ODPi has the following:
 
 * The final ODPi specs
-* [Testing harness](http://repo.odpi.org/repository/ODPi/1.0/acceptance-tests/) for Hadoop distros to use for validating compliance
-* [Toolset for building an ODPi reference implimentation](https://github.com/odpi/specs/wiki/Build-ODPi-Compliant-Testing-Sandbox) for application vendors to test against.
+* [Testing harness](http://repo.odpi.org/ODPi/1.0/acceptance-tests/) for Hadoop distros to use for validating compliance
+* [Binary artifacts for the ODPi reference implementation](http://repo.odpi.org/ODPi/1.0) and [toolset for building an ODPi reference implimentation](https://github.com/odpi/specs/wiki/Build-ODPi-Compliant-Testing-Sandbox) for application vendors to test against.
 
 We have a defined [release process and schedule](https://github.com/odpi/specs/wiki/ReleaseStatus), and [publish all our assets publicly](http://repo.odpi.org/repository/ODPi/) for anyone to use.
 
