@@ -12,6 +12,16 @@ As defined in the TSC/RT Charter, the Technical Steering Committee (TSC) oversee
 * Allen Wittenauer (Altiscale)
 * Raj Desai (IBM)
 
+The following individuals will begin service on the TSC on 2016-03-31
+
+* Alan Gates - Hortonworks
+* Ganesh Raju - Linaro
+* Paul Kent - SAS
+* Raj Desai - IBM
+* Roman Shaposhnik - Pivotal
+* Thomas Weise - DataTorrent
+* Vignesh Mahadevan - Infosys
+
 ## Meetings
 
 The TSC meets every other Thursday at 1pm US Pacific Time/4pm US Eastern Time. The next meeting is scheduled for **Thursday, March 24, 2016**
