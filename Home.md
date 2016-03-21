@@ -47,3 +47,4 @@ The ODPi is managed by the Linux Foundation as a part of it's Collaborative Proj
 You can learn more about these groups at the links below.
 
 * [Technical Steering Committee (TSC)](https://github.com/odpi/specs/wiki/TSC)
+* [Release Team (RT)](https://github.com/odpi/specs/wiki/RT)
