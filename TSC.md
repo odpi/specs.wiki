@@ -24,7 +24,7 @@ The following individuals will begin service on the TSC on 2016-03-31
 
 ## Meetings
 
-The TSC meets every other Thursday at 1pm US Pacific Time/4pm US Eastern Time. The next meeting is scheduled for **Thursday, March 24, 2016**
+The TSC meets every other Thursday at 1pm US Pacific Time/4pm US Eastern Time. The next meeting is scheduled for **Thursday, April 7, 2016**
 
 You can join the call using the conference details below.
 
@@ -48,3 +48,4 @@ You can join the call using the conference details below.
 * [2015-01-28](tsc_meeting_notes/ODPi TSC Meeting Notes 20160128.docx)
 * [2015-02-25](tsc_meeting_notes/ODPi TSC Meeting Notes 20160225.docx)
 * [2015-03-08](tsc_meeting_notes/ODPi TSC Meeting Notes 20160308.docx)
+* [2015-03-24](tsc_meeting_notes/ODPi TSC Meeting Notes 20160324.docx)
