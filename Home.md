@@ -21,7 +21,7 @@ We have a defined [release process and schedule](https://github.com/odpi/specs/w
 
 # Validating ODPi compliance
 
-Hadoop distributions can learn more about certifying if they are compliant at (https://github.com/odpi/self-certification-reports). Application vendors and end-users can also visit that repo to see which distributions are reporting being ODPi compliant.
+Hadoop distributions can learn more about certifying if they are compliant at https://github.com/odpi/self-certification-reports. Application vendors and end-users can also visit that repo to see which distributions are reporting being ODPi compliant.
 
 # How to participate
 
