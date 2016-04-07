@@ -4,16 +4,6 @@ As defined in the TSC/RT Charter, the Technical Steering Committee (TSC) oversee
 
 ## Current membership
 
-* Alan Gates (Hortonworks) - Chairperson
-* Gavin Lu (VMware)
-* Craig Rubendall (SAS)
-* Roman Shaposhnik (Pivotal)
-* Scott Gray (IBM)
-* Allen Wittenauer (Altiscale)
-* Raj Desai (IBM)
-
-The following individuals will begin service on the TSC on 2016-03-31
-
 * Alan Gates - Hortonworks
 * Ganesh Raju - Linaro
 * Paul Kent - SAS
