@@ -11,13 +11,6 @@ The RT serves for a period of 1 year starting from March 31.
 
 ## Current membership
 
-* Craig Rubendall (SAS)
-* Roman Shaposhnik (Pivotal)
-* Scott Gray (IBM)
-* Esteban Torres (VMware)
-
-The following individuals will begin service on the RT on 2016-03-31
-
 * Scott Gray – IBM
 * Roman Shaposhnik – Pivotal
 * Smiti Sharma – EMC
