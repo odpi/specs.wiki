@@ -23,12 +23,12 @@ level.
 If you have a lot of experience with ODPi and upstream projects, some of the following steps
 could be skipped, but for the benefits of new ODPi members and contributors this is how the
 overall workflow looks like:
-    1. Start with building a patched version of ODPi reference implementation hitting the repos and branches you fork from ODPi organization (you can take a look at our Jenkins jobs definitions for understanding how the reference implementation is supposed to be built).
-    1. For all the repos that need to be patched submit a PR via GitHub against the ODPi repos
-    1. Update ODPi JIRAs with pointers to all the required PRs
-    1. Start investigating if the changes you made are available in newer versions of the components you had to patch (this may be a good step #0 actually ;-)). Update ODPi JIRA with your findings.
-    1. If newer versions of the patched component have a change already available, investigate how easy it would be to backport it into the current ODPi version vs. bumping the version of the component to the version that has the patch available. This may require an email exchange on the ODPi mailing list and/or upstream component one. Regardless of the outcome of upgrade vs. backport discussion make sure to update the OPDi JIRA with pointers to upstream JIRAs that dealt with the issue.
-     1. If newer version of the patched component suffers from the same problem start by filing an upstream JIRA, providing your patch and working with an upstream community to get the patch accepted. If you need help don't hesitate to ask on the ODPi technical mailing list. Also, make sure to always update OPDi JIRA with pointer to upstream JIRAs tracking the patch integration.
+1. Start with building a patched version of ODPi reference implementation hitting the repos and branches you fork from ODPi organization (you can take a look at our Jenkins jobs definitions for understanding how the reference implementation is supposed to be built).
+2. For all the repos that need to be patched submit a PR via GitHub against the ODPi repos
+3. Update ODPi JIRAs with pointers to all the required PRs
+4. Start investigating if the changes you made are available in newer versions of the components you had to patch (this may be a good step #0 actually ;-)). Update ODPi JIRA with your findings.
+5. If newer versions of the patched component have a change already available, investigate how easy it would be to backport it into the current ODPi version vs. bumping the version of the component to the version that has the patch available. This may require an email exchange on the ODPi mailing list and/or upstream component one. Regardless of the outcome of upgrade vs. backport discussion make sure to update the OPDi JIRA with pointers to upstream JIRAs that dealt with the issue.
+6. If newer version of the patched component suffers from the same problem start by filing an upstream JIRA, providing your patch and working with an upstream community to get the patch accepted. If you need help don't hesitate to ask on the ODPi technical mailing list. Also, make sure to always update OPDi JIRA with pointer to upstream JIRAs tracking the patch integration.
 
 # The ODPi reference implementation update
 
