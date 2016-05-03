@@ -23,6 +23,7 @@ level.
 If you have a lot of experience with ODPi and upstream projects, some of the following steps
 could be skipped, but for the benefits of new ODPi members and contributors this is how the
 overall workflow looks like:
+
 1. Start with building a patched version of ODPi reference implementation hitting the repos and branches you fork from ODPi organization (you can take a look at our Jenkins jobs definitions for understanding how the reference implementation is supposed to be built).
 2. For all the repos that need to be patched submit a PR via GitHub against the ODPi repos
 3. Update ODPi JIRAs with pointers to all the required PRs
