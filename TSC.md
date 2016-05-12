@@ -14,7 +14,7 @@ As defined in the TSC/RT Charter, the Technical Steering Committee (TSC) oversee
 
 ## Meetings
 
-The TSC meets every other Thursday at 1pm US Pacific Time/4pm US Eastern Time. The next meeting is scheduled for **Thursday, May 5, 2016**
+The TSC meets on the first Thursday of each month at 1pm US Pacific Time/4pm US Eastern Time. The next meeting is scheduled for **Thursday, June 2, 2016**
 
 You can join the call using the conference details below.
 
@@ -41,3 +41,4 @@ You can join the call using the conference details below.
 * [2015-03-24](tsc_meeting_notes/ODPi TSC Meeting Notes 20160324.docx)
 * [2015-04-07](tsc_meeting_notes/ODPi TSC Meeting Notes 20160407.docx)
 * [2015-04-21](tsc_meeting_notes/ODPi TSC Meeting Notes 20160421.docx)
+* [2015-05-11](tsc_meeting_notes/ODPi TSC Meeting Notes 20160511.docx)
