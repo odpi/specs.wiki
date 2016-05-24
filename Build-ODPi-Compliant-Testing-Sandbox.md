@@ -8,7 +8,7 @@ If you just installed Vagrant install the required plugins.  You may also need t
 Next, clone the ODPi BigTop repo and run the build script using the commands below.
 
     git clone https://github.com/odpi/bigtop.git
-    cd bigtop/bigtop-deploy/vm/vagrant
+    cd bigtop/bigtop-deploy/vm/vagrant-puppet-vm
     git checkout -b odpi-master
     ./create-sandboxes.sh
     
