@@ -9,7 +9,7 @@ Next, clone the ODPi BigTop repo and run the build script using the commands bel
 
     git clone https://github.com/odpi/bigtop.git
     cd bigtop/bigtop-deploy/vm/vagrant-puppet-vm
-    git checkout -b odpi-master
+    git checkout --track origin/odpi-master
     ./create-sandboxes.sh
     
 Launch the generated VM image in VirtualBox.
