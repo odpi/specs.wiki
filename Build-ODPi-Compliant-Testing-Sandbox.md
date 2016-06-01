@@ -14,4 +14,8 @@ Next, clone the ODPi BigTop repo and run the build script using the commands bel
     
 Launch the generated VM image in VirtualBox.
 
+Note: Upgrade the packages in the Vagrant image using the below command before running any tests ( see [ODPI-130](https://jira.odpi.org/browse/ODPI-130) )
+
+    sudo yum upgrade
+
 1.  Make sure your versions of Vagrant and VirtualBox will play well together.  For example VirtualBox 5.x requires Vagrant 1.8
