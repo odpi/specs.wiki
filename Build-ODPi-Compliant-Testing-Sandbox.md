@@ -8,10 +8,14 @@ If you just installed Vagrant install the required plugins.  You may also need t
 Next, clone the ODPi BigTop repo and run the build script using the commands below.
 
     git clone https://github.com/odpi/bigtop.git
-    cd bigtop/bigtop-deploy/vm/vagrant
-    git checkout -b odpi-master
+    cd bigtop/bigtop-deploy/vm/vagrant-puppet-vm
+    git checkout --track origin/odpi-master
     ./create-sandboxes.sh
     
 Launch the generated VM image in VirtualBox.
+
+Note: Upgrade the packages in the Vagrant image using the below command before running any tests ( see [ODPI-130](https://jira.odpi.org/browse/ODPI-130) )
+
+    sudo yum upgrade
 
 1.  Make sure your versions of Vagrant and VirtualBox will play well together.  For example VirtualBox 5.x requires Vagrant 1.8

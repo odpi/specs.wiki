@@ -32,7 +32,7 @@ The RT is tasked with defining a software release. Any ODPi member can provide i
 
 2. RT consolidates member lists into a single “ODPi Prioritized Backlog List”  
 
-   This list will be published on GitHub at [....]. Prioritization will be determined by the
+   This list will be maintained in [JIRA](https://jira.odpi.org/secure/IssueNavigator.jspa?mode=hide&requestId=10203). Prioritization will be determined by the
    number of member requests.
 
 3. RT asks members to vote on the project changes for the release
