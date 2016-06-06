@@ -2,7 +2,7 @@ Welcome to the ODPi wiki! Here you can learn more about the project, what we rel
 
 # What is ODPi?
 
-ODPi is an effort led by Hadoop distros, application vendors, and end users in the Hadoop ecosystem for building a standard specification for Hadoop distros to adhere to. You can learn more about it at http://odpi.org.
+ODPi is an effort led by Apache Hadoop distros, application vendors, and end users in the Apache Hadoop ecosystem for building a standard specification for Apache Hadoop distros to adhere to. You can learn more about it at http://odpi.org.
 
 The ODPi current produces two specifications:
 
@@ -21,7 +21,10 @@ We have a defined [release process and schedule](https://github.com/odpi/specs/w
 
 # Validating ODPi compliance
 
-Hadoop distributions can learn more about certifying if they are compliant at https://github.com/odpi/self-certification-reports. Application vendors and end-users can also visit that repo to see which distributions are reporting being ODPi compliant.
+Apache Hadoop distributions can become ODPi compliant, ensuring their product follows the specifications outlined in the ODPi specifications. 
+
+* Learn how to determine [ODPi compliance](https://github.com/odpi/specs/wiki/ODPiCompliance)
+* See reports of which Apache Hadoop distributions are [ODPi Compliant](https://github.com/odpi/self-certification-reports).
 
 # How to participate
 
