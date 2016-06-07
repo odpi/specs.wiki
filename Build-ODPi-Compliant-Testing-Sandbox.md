@@ -12,10 +12,15 @@ Next, clone the ODPi BigTop repo and run the build script using the commands bel
     git checkout --track origin/odpi-master
     ./create-sandboxes.sh
     
-Launch the generated VM image in VirtualBox.
+You can use the generated image by launching the generated VM image in VirtualBox. Username is *root* and password is *puppet*.
+
+Alternatively, you can use vagrant to launch the image as shown below:
+
+    vagrant up
+    vagrant ssh
 
 Note: Upgrade the packages in the Vagrant image using the below command before running any tests ( see [ODPI-130](https://jira.odpi.org/browse/ODPI-130) )
 
-    sudo yum upgrade
+    sudo yum -y upgrade
 
 1.  Make sure your versions of Vagrant and VirtualBox will play well together.  For example VirtualBox 5.x requires Vagrant 1.8
