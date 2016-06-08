@@ -51,3 +51,5 @@ You can learn more about these groups at the links below.
 
 * [Technical Steering Committee (TSC)](https://github.com/odpi/specs/wiki/TSC)
 * [Release Team (RT)](https://github.com/odpi/specs/wiki/RT)
+* [Runtime PMC](https://github.com/odpi/specs/wiki/RuntimePMC)
+* [Operations PMC](https://github.com/odpi/specs/wiki/OperationsPMC)
