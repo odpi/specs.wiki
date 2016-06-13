@@ -1,6 +1,6 @@
 # Notes from the ODPi Operations PMC 6/8 meeting
 
-Attendees: Raj Desai, Alan Gates, ???? [Raj can you provide full list of attendees?]
+Attendees: Raj Desai, Alan Gates, Scott Gray, Clint Edwards, Roman Shaposhnik
 
 1) Determine frequency of PMC meetings (Every week? Every other week?)
 Every other week, close to release ever week if necessary.
