@@ -8,4 +8,4 @@ As defined in the TSC/RT Charter, the Runtime PMC oversees all development of th
 
 ## Past meeting notes
 
-* [2016-06-10](OperationsPMC-20160610)
+* [2016-06-10](RuntimePMC-20160610)
