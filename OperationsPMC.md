@@ -1,6 +1,6 @@
 # Operations PMC
 
-As defined in the TSC/RT Charter, the Operations PMC oversees all development of the Operations specification.
+As defined in the TSC/RT Charter, the Operations PMC oversees all development of the [Operations specification](https://github.com/odpi/specs/blob/master/ODPi-Operations.md).
 
 ## Current membership
 
