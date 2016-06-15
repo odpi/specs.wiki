@@ -1,6 +1,6 @@
-# Operations PMC
+# Runtime PMC
 
-As defined in the TSC/RT Charter, the Runtime PMC oversees all development of the Runtime specification.
+As defined in the TSC/RT Charter, the Runtime PMC oversees all development of the [Runtime specification](https://github.com/odpi/specs/blob/master/ODPi-Runtime.md).
 
 ## Current membership
 
