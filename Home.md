@@ -41,7 +41,7 @@ You can join the conversation by subscribing to the mailing list at:
 
 https://lists.odpi.org/mailman3/lists/odpi-technical.lists.odpi.org/
 
-Also, join our slack channel at http://odpi.slack.com. You need to email the list above to get an invite to join.
+Also, join our slack channel at https://slack.odpi.org.
 
 # Governance
 
