@@ -16,3 +16,4 @@ As defined in the TSC/RT Charter, the Operations PMC oversees all development of
 ## Past meeting notes
 
 * [2016-06-08](OperationsPMC-20160608)
+* [2016-06-15](OperationsPMC-20160615)
