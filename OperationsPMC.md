@@ -11,6 +11,10 @@ As defined in the TSC/RT Charter, the Operations PMC oversees all development of
 * Sumit Mohanty (Hortonworks)
 * Yusaku Sako (Hortonworks)
 
+## ODPi Operations Spec
+
+The spec can temporarily be found on [google docs](https://docs.google.com/document/d/12FAckmGK-DySmus67djYXyjcmZ9H40Ba11yCovwuTOs/edit?usp=sharing)
+
 ## Meetings
 
 ## Past meeting notes
