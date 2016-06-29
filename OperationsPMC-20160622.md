@@ -21,6 +21,8 @@ Need to split the spec into what the distribution must do and what the services 
 
 We will move the spec out to google docs so we can have multiple people working on this spec and then move it back once we have it stabilized.  Tim will put it up on google doc.
 
+>> https://docs.google.com/document/d/12FAckmGK-DySmus67djYXyjcmZ9H40Ba11yCovwuTOs/edit?usp=sharing
+
 Stack delivery mechanism need to decide on an approach.  Management packs, extensions, dump of services directly into stacks/<stack-name>/<stack-version>.  
 
 Should we limit the ambari version to a minimum of 2.4.  This means we could build a custom service for 2.4 and we'd need to test whether that custom service is compatible.
