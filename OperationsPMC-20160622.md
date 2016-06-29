@@ -6,7 +6,9 @@
 
 The issues between AMBARI-12885 and AMBARI-14854 have been resolved.  AMBARI-12885 will be delivered and AMBARI-14854 will be enhanced to cover installing extensions.
 
-Follow up on DB error with 12885.  <This was not an issue.  You can't apply a new jar with  AMBARI-12885 on a DB built prior to AMBARI-12885.>
+Follow up on DB error with 12885.
+
+>> This was not an issue.  You can't apply a new jar with  AMBARI-12885 on a DB built prior to AMBARI-12885.
 
 
 ### 2)Determine edits needed in draft Ambari spec.
