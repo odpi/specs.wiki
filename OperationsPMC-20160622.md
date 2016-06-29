@@ -1,4 +1,4 @@
-# Notes from the ODPi Operations PMC 6/15 meeting
+# Notes from the ODPi Operations PMC 6/22 meeting
 
 **Attendees**: Tim Thorpe, Scott Gray, Yusaku Sako, Roman Shaposhnik, Raj Desai
 
