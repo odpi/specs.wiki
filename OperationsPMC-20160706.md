@@ -1,6 +1,6 @@
 Notes from the ODPi Operations PMC 7/6 meeting
 
-Attendees: Tim Thorpe, Yusaku Sako, Roman Shaposhnik, Sumit Mohanty, Nate Cole, Alan Gates
+Attendees: Tim Thorpe, Yusaku Sako, Roman Shaposhnik, Sumit Mohanty, Nate D'Amico, Alan Gates
 
 1)	Update on status of remaining Ambari issues
 
