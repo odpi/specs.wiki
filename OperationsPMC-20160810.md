@@ -24,4 +24,4 @@ When we have a draft version of the operations spec for Ambari, we can go over t
 
 6) Need a meeting August 17th? 
 
-Will decide this on the hack-a-thon meeting tomorrow.
+Next meeting will be August 24th.
