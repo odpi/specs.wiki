@@ -1,0 +1,3 @@
+Our current plan is to deliver the first publicly consumable artifact of the next release of ODPi by Hadoop World Strata NY (9/26-9/30). This gives us total of 6 weeks which is more like 4 weeks of development time + 2 weeks for individual member companies testing time.
+
+I would like to invite all the parties who plan to directly contribute to HCFS specification efforts to a "Sprint Planning" so that we can lock the exact scope and start tracking it via ODPi JIRA.
