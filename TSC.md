@@ -8,7 +8,6 @@ As defined in the TSC/RT Charter, the Technical Steering Committee (TSC) oversee
 * Ganesh Raju - Linaro
 * Paul Kent - SAS
 * Raj Desai - IBM
-* Roman Shaposhnik - Pivotal
 * Thomas Weise - DataTorrent
 * Vignesh Mahadevan - Infosys
 
