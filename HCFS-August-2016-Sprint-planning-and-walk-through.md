@@ -10,9 +10,9 @@ Roll call:
    * Chris Nauroth
 
 AI:
-   Matt: to commit/send PR for his doc to the feature branch https://github.com/odpi/specs/tree/ODPI-168
-   Roman: get back to Operations working group with the feedback on managing HCFS 3d party FSes
-   PC: to share IBM wiki/docs documenting how GPFS integrates with Ambari
+   * Matt: to commit/send PR for his doc to the feature branch https://github.com/odpi/specs/tree/ODPI-168
+   * Roman: get back to Operations working group with the feedback on managing HCFS 3d party FSes
+   * PC: to share IBM wiki/docs documenting how GPFS integrates with Ambari
 
 Meeting notes:
    * Matt presenting his HCFS installation and configuration paper for 3d party filesystems.
