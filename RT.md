@@ -12,7 +12,6 @@ The RT serves for a period of 1 year starting from March 31.
 ## Current membership
 
 * Scott Gray – IBM (Chairperson)
-* Roman Shaposhnik – Pivotal
 * Smiti Sharma – EMC
 * Sumit Mohanty – Hortonworks
 * Nitin Lamba - Ampool
