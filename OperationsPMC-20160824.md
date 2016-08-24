@@ -1,3 +1,5 @@
+Notes from the ODPi Operations PMC 8/24 meeting
+
 Attendees: Alan Gates, Sumit Mohanty, Roman Shaposhnick, Tim Thorpe, Yusaku Sako
 
 1) Operations spec
