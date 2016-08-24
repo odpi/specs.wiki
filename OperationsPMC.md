@@ -19,6 +19,7 @@ The spec can temporarily be found on [google docs](https://docs.google.com/docum
 
 ## Past meeting notes
 
+* [2016-08-24](OperationsPMC-20160824)
 * [2016-08-10](OperationsPMC-20160810)
 * [2016-08-03](OperationsPMC-20160803)
 * [2016-07-20](OperationsPMC-20160720)
