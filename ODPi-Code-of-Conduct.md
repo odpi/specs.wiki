@@ -85,4 +85,4 @@ This code is based on the [Hyperledger Project](https://github.com/hyperledger/h
 
 ## Status
 
-This is a draft, to be approved by the ODPi TSC.
+Approved by ODPi TSC on 2016/08/05 and ODPi Board of Directors on 2016/08/18
