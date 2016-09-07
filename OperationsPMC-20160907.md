@@ -1,6 +1,6 @@
 
 
-Notes from the ODPi Operations PMC 8/24 meeting
+Notes from the ODPi Operations PMC 9/07 meeting
 
 Attendees: Alan Gates, Roman Shaposhnick, Sumit Mohanty, Tim Thorpe
 
