@@ -6,7 +6,7 @@ Attendees: Alan Gates, Roman Shaposhnick, Sumit Mohanty, Tim Thorpe, Nitin
 
 1) Operations spec
 
-Sumit will take on the documenting how to enable kerberos for a custom service.  Need to add more to the ambari section.  Possible areas needing work: kerberos, monitoring, alerts, widgets, Ambari python scripts, stack-select/conf-select and hooks.
+Sumit will take on documenting how to enable kerberos for a custom service.  Need to add more to the ambari section.  Possible areas needing work: kerberos, monitoring, alerts, widgets, Ambari python scripts, stack-select/conf-select and hooks.
 
 2) Versioning the wiki documentation
 
