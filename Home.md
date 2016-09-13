@@ -23,8 +23,8 @@ We have a defined [release process and schedule](https://github.com/odpi/specs/w
 
 Apache Hadoop distributions can become ODPi compliant, ensuring their product follows the specifications outlined in the ODPi specifications. 
 
-* Learn how to determine [ODPi compliance](https://github.com/odpi/specs/wiki/ODPiCompliance)
-* See reports of which Apache Hadoop distributions are [ODPi Compliant](https://github.com/odpi/self-certification-reports).
+* Learn how to determine [ODPi compliance](https://github.com/odpi/self-certification-reports/blob/master/README.md)
+* See reports of which Apache Hadoop Platforms and Applications are [ODPi Compliant](https://github.com/odpi/self-certification-reports).
 
 # How to participate
 
