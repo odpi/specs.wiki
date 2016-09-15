@@ -7,7 +7,7 @@ As defined in the TSC/RT Charter, the Operations PMC oversees all development of
 * Alan Gates (Hortonworks)
 * Nate D'Amico (Reactor8/Pivotal)
 * Roman Shaposhnick (Pivotal)
-* Scott Gray (IBM)
+* Scott Gray
 * Sumit Mohanty (Hortonworks)
 * Yusaku Sako (Hortonworks)
 
