@@ -6,6 +6,10 @@ Attendees: Roman Shaposhnick, Tim Thorpe
 
 Tim will contact Sumit for an update on this.
 
+Sumit updated the operations spec to point to https://github.com/apache/ambari/blob/trunk/ambari-server/docs/security/kerberos/kerberos_descriptor.md
+
+This should contain enough information for this release.
+
 2) Monitoring, alerts, widgets
 
 Tim will try to look at alerts and widgets.  Tim added a bit of information for monitoring.
