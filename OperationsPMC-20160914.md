@@ -18,6 +18,11 @@ Tim will try to look at alerts and widgets.  Tim added a bit of information for 
 
 File jiras on all of the above, including refactoring odpi stack to install under versioned directories.  All of this will be out of scope for the current operation spec.
 
+    Task ODPI-189 - Document Ambari python scripts
+    Task ODPI-190 - Document stack-select and conf-select
+    Task ODPI-191 - Document stack hooks
+    Task ODPI-192 - ODPi service install should be refactored to install into versioned directories
+
 4) Inheritance (stack, service, extension)
 
 Tim will attempt to fill in some information for stacks and services.  Some of this will fall out of scope for this release.
