@@ -1,6 +1,6 @@
 Notes from the ODPi Operations PMC 9/28 meeting
 
-Attendees: Roman, Tanping, Tim Thorpe
+Attendees: Roman Shaposhnick, Tanping Wang, Tim Thorpe
 
 1) Kerberos documentation
 
