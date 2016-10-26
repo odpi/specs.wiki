@@ -1,6 +1,6 @@
 
 
-Notes from the ODPi Operations PMC 10/12 meeting
+Notes from the ODPi Operations PMC 10/19 meeting
 
 Attendees: Roman Shaposhnick, Nitin Lamba, Tim Thorpe
 
