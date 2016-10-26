@@ -19,7 +19,7 @@ The spec can be found on [github](https://github.com/odpi/specs/blob/master/ODPi
 
 ## Past meeting notes
 
-* [2016-10-26](OperationsPMC-201610266)
+* [2016-10-26](OperationsPMC-20161026)
 * [2016-10-19](OperationsPMC-20161019)
 * [2016-10-12](OperationsPMC-20161012)
 * [2016-09-28](OperationsPMC-20160928)
