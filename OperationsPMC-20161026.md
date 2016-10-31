@@ -1,4 +1,4 @@
-Notes from the ODPi Operations PMC 10/19 meeting
+Notes from the ODPi Operations PMC 10/26 meeting
 
 Attendees: Roman Shaposhnick, Tanping Wang, Sumit Monanty, Nitin Lamba, Tim Thorpe
 
