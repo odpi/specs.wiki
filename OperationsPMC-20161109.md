@@ -4,7 +4,7 @@ Attendees: Sumit Mohanty, Tanping Wang, Tim Thorpe
 
 1) Roman has an outstanding change set for the self certification questionnaire
 
-Need to determine when Roman will be able to deliver the changes.  Tim will send email to get status.
+Need to determine when Roman will be able to deliver the changes.  Tim will send email to get status.  Change set was delivered.
 
 2) Ambari 2.4.2 release - Any news on the timing of the release? 
 
