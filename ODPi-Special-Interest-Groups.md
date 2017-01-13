@@ -19,4 +19,4 @@ SIGs can be proposed anytime, but since, at the very minimum they expect to prod
 
 ### 2. SIG approval
 
-After a SIG is proposed on the ODPi technical mailing list 
+After a SIG is proposed on the ODPi technical mailing list the next phase is a discussion process culminating by an approval process by the TSC. All it takes to get onto the TSC radar for approval is to add [your proposal to the upcoming agenda](https://github.com/odpi/specs/wiki/TSC#upcoming-agenda)
