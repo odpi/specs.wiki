@@ -29,6 +29,9 @@ You can join the call using the conference details below.
     China (Toll-free): 4007 160004
     Germany (Toll-free): 0 800 723 5120
 
+## Upcoming agenda
+  * Your item here
+
 ## Past meeting notes
 
 * [2017-01-12](https://github.com/odpi/specs/wiki/2017-01-12-ODPi-TSC-Meeting-Notes)
