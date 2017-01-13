@@ -4,17 +4,14 @@ Welcome to the ODPi wiki! Here you can learn more about the project, what we rel
 
 ODPi is an effort led by Apache Hadoop distros, application vendors, and end users in the Apache Hadoop ecosystem for building a standard specification for Apache Hadoop distros to adhere to. You can learn more about it at http://odpi.org.
 
-The ODPi current produces two specifications:
-
-* [Runtime spec](https://github.com/odpi/specs/wiki/ODPi-Runtime-Spec)
-* [Operations spec](https://github.com/odpi/specs/wiki/ODPi-Operations-Spec)
-
-# What ODPi produces?
+# What does ODPi produce?
 
 Each Approved Software Platform Release from ODPi has the following:
 
-* The final ODPi specs
-* [Testing harness](http://repo.odpi.org/ODPi/1.0/acceptance-tests/) for Hadoop distros to use for validating compliance
+* The final set of ODPi specifications
+  * [Runtime spec](https://github.com/odpi/specs/wiki/ODPi-Runtime-Spec)
+  * [Operations spec](https://github.com/odpi/specs/wiki/ODPi-Operations-Spec)
+* [Testing harness](http://repo.odpi.org/ODPi/latest/acceptance-tests/) for Hadoop distros to use for validating compliance
 * [Binary artifacts for the ODPi reference implementation](http://repo.odpi.org/ODPi/1.0) and [toolset for building an ODPi reference implimentation](https://github.com/odpi/specs/wiki/Build-ODPi-Compliant-Testing-Sandbox) for application vendors to test against.
 
 We have a defined [release process and schedule](https://github.com/odpi/specs/wiki/ReleaseStatus), and [publish all our assets publicly](http://repo.odpi.org/repository/ODPi/) for anyone to use.
@@ -28,12 +25,13 @@ Apache Hadoop distributions can become ODPi compliant, ensuring their product fo
 
 # How to participate
 
-You can participate in the ODPi efforts by either giving feedback on the spec, or providing tests for validating ODPi compliance. 
+One way you can participate in the ODPi efforts by helping PMCs drive the next release of ODPi by providing feedback on the spec, or providing tests for validating ODPi compliance:
+  * Learn more about how to [give feedback on the spec](https://github.com/odpi/specs/wiki/GiveFeedback)
+  * Learn more about how to [contribute tests for validating ODPi compliance](https://github.com/odpi/specs/wiki/Contributing)
 
-* Learn more about how to [give feedback on the spec](https://github.com/odpi/specs/wiki/GiveFeedback)
-* Learn more about how to [contribute tests for validating ODPi compliance](https://github.com/odpi/specs/wiki/Contributing)
+Another way you can participate is via a [Special Interest Group (SIG)](https://github.com/odpi/specs/wiki/ODPi-Special-Interest-Groups) route. SIGs are meant to provide ODPi developers and big data practitioners a forum for exchanging ideas and doing the kind of exploratory work that can inform direction of PMCs. 
 
-ODPi has corporate sponsorship opportunities available if your organization is interested. Contact jmertic@linuxfoundation.org for more information.
+Last, but definitely not least, ODPi has corporate sponsorship opportunities available if your organization is interested. Contact jmertic@linuxfoundation.org for more information.
 
 # Joining the conversation
 
