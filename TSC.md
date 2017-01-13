@@ -31,6 +31,7 @@ You can join the call using the conference details below.
 
 ## Past meeting notes
 
+* [2017-01-12](https://github.com/odpi/specs/wiki/2017-01-12-ODPi-TSC-Meeting-Notes)
 * [2016-11-03](https://github.com/odpi/specs/wiki/2016-11-03-ODPi-TSC-Meeting-Notes)
 * [2016-10-06](tsc_meeting_notes/ODPi TSC Meeting Notes 20161006.docx)
 * [2016-09-01](https://github.com/odpi/specs/wiki/2016-09-01-ODPi-TSC-Meeting-Notes)
