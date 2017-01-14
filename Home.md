@@ -29,7 +29,7 @@ One way you can participate in the ODPi efforts by helping PMCs drive the next r
   * Learn more about how to [give feedback on the spec](https://github.com/odpi/specs/wiki/GiveFeedback)
   * Learn more about how to [contribute tests for validating ODPi compliance](https://github.com/odpi/specs/wiki/Contributing)
 
-Another way you can participate is via a [Special Interest Group (SIG)](https://github.com/odpi/specs/wiki/ODPi-Special-Interest-Groups) route. SIGs are meant to provide ODPi developers and big data practitioners a forum for exchanging ideas and doing the kind of exploratory work that can inform direction of PMCs. 
+Another way you can participate is via a [Special Interest Group (SIG)](https://github.com/odpi/sig-reports/wiki) route. SIGs are meant to provide ODPi developers and big data practitioners a forum for exchanging ideas and doing the kind of exploratory work that can inform direction of PMCs. 
 
 Last, but definitely not least, ODPi has corporate sponsorship opportunities available if your organization is interested. Contact jmertic@linuxfoundation.org for more information.
 
