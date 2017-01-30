@@ -8,32 +8,33 @@ As defined in the TSC/RT Charter, the Technical Steering Committee (TSC) oversee
 * Ganesh Raju - Linaro
 * Paul Kent - SAS
 * Raj Desai - IBM
-* Thomas Weise - DataTorrent
-* Vignesh Mahadevan - Infosys
+* Nitin Lamba - Ampool
 
 ## Meetings
 
-The TSC meets on the first Thursday of each month at 1pm US Pacific Time/4pm US Eastern Time. The next meeting is scheduled for **Thursday, September 1, 2016**
+The TSC meets on the first Thursday of each month at 1pm US Pacific Time/4pm US Eastern Time. The next meeting is scheduled for **Thursday, March 2, 2017**
 
 You can join the call using the conference details below.
 
-    Please join my meeting from your computer, tablet or smartphone.
-    https://global.gotomeeting.com/join/778839261
-    
-    You can also dial in using your phone.
-    United States +1 (224) 501-3318
-    
-    Access Code: 778-839-261 
-    
-    More phone numbers
-    China (Toll-free): 4007 160004
-    Germany (Toll-free): 0 800 723 5120
+ODPi TSC meeting ( monthly ) 
+
+Please join my meeting from your computer, tablet or smartphone. 
+https://global.gotomeeting.com/join/579571597 
+
+You can also dial in using your phone. 
+United States (Toll Free): 1 877 309 2070 
+United States: +1 (224) 501-3316 
+
+Access Code: 579-571-597 
+
+First GoToMeeting? Try a test session: http://help.citrix.com/getready 
 
 ## Upcoming agenda
   * Your item here
 
 ## Past meeting notes
 
+* [2017-01-30](https://github.com/odpi/specs/wiki/2017-01-30-ODPi-TSC-Meeting-Notes)
 * [2017-01-12](https://github.com/odpi/specs/wiki/2017-01-12-ODPi-TSC-Meeting-Notes)
 * [2016-11-03](https://github.com/odpi/specs/wiki/2016-11-03-ODPi-TSC-Meeting-Notes)
 * [2016-10-06](tsc_meeting_notes/ODPi TSC Meeting Notes 20161006.docx)
