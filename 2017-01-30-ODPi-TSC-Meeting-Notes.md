@@ -10,10 +10,6 @@
  * [Paul] Send out YARN improvement ideas that we can consider for ODPi 2.1 release
  * [Roman] Close a loop with Hadoop 3.0 and ODPi
 
-# Decisions
- * Spark work is pushed to a proposed SIG
- * HBase work is pushed to a proposed SIG
-
 # Discussion
 
 With RT not getting re-elected TSC has become THE technical governance
