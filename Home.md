@@ -43,11 +43,11 @@ Also, join our slack channel at https://slack.odpi.org.
 
 # Governance
 
-The ODPi is managed by the Linux Foundation as a part of it's Collaborative Project program. The technical community is led by a 7 person Technical Steering Committee, while the release management is governed by a cross-functional team represented from the community and members. There are additionally PMCs dedicated to the Operations and Runtime spec for guiding it's development.
+The ODPi is managed by the Linux Foundation as a part of it's Project program. The technical community is led by a 7 person Technical Steering Committee. There are additionally PMCs dedicated to the Operations and Runtime spec for guiding it's development.
 
 You can learn more about these groups at the links below.
 
 * [Technical Steering Committee (TSC)](https://github.com/odpi/specs/wiki/TSC)
-* [Release Team (RT)](https://github.com/odpi/specs/wiki/RT)
+* [Special Interest Groups (RT)](https://github.com/odpi/sig-reports/wiki)
 * [Runtime PMC](https://github.com/odpi/specs/wiki/RuntimePMC)
 * [Operations PMC](https://github.com/odpi/specs/wiki/OperationsPMC)
