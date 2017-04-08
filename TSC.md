@@ -34,6 +34,7 @@ First GoToMeeting? Try a test session: http://help.citrix.com/getready
 
 ## Past meeting notes
 
+* [2017-04-06](https://github.com/odpi/specs/wiki/2017-04-06-ODPi-TSC-Meeting-Notes)
 * [2017-03-02](https://github.com/odpi/specs/wiki/2017-03-02-ODPi-TSC-Meeting-Notes)
 * [2017-01-30](https://github.com/odpi/specs/wiki/2017-01-30-ODPi-TSC-Meeting-Notes)
 * [2017-01-12](https://github.com/odpi/specs/wiki/2017-01-12-ODPi-TSC-Meeting-Notes)
