@@ -30,7 +30,17 @@ Access Code: 579-571-597
 First GoToMeeting? Try a test session: http://help.citrix.com/getready 
 
 ## Upcoming agenda
-  * Your item here
+  * Pending AIs:
+     * Pradeep to find out whether IBM is doing anything with BigBench
+     * Paul to propose Benchmarking SIG
+  * Hadoop 2.8 feedback
+  * TSC Board request discussion
+  * ODPi.next release planning
+     * Hive 2
+     * Kafka
+     * Bigtop testsuite improvements
+     * ???
+  * SIG reports
 
 ## Past meeting notes
 
