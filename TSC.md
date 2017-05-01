@@ -40,7 +40,9 @@ First GoToMeeting? Try a test session: http://help.citrix.com/getready
      * Kafka
      * Bigtop testsuite improvements
      * ???
+  * Board investment in Bigtop related activities
   * SIG reports
+     * Security: slow, but steady progress. Need to escalate lack of volunteers for both content creation and content review. At least for content review we need to have more that IBM and HortonWorks volunteers. This is becoming a pressing concern.
 
 ## Past meeting notes
 
