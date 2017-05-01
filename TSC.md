@@ -1,6 +1,6 @@
 # Technical Steering Committee
 
-As defined in the TSC/RT Charter, the Technical Steering Committee (TSC) oversees all technical work done in the ODPi. It is composed of 7 members elected by the ODPi maintainers for a period of 1 year starting from March 31.
+As defined in the TSC/RT Charter, the Technical Steering Committee (TSC) oversees all technical work done in the ODPi. It is composed of 7 members elected by the ODPi maintainers for a period of 1 year starting from January 1.
 
 ## Current membership
 
@@ -12,7 +12,7 @@ As defined in the TSC/RT Charter, the Technical Steering Committee (TSC) oversee
 
 ## Meetings
 
-The TSC meets on the first Thursday of each month at 1pm US Pacific Time/4pm US Eastern Time. The next meeting is scheduled for **Thursday, March 2, 2017**
+The TSC meets on the first Thursday of each month at 1pm US Pacific Time/4pm US Eastern Time. The next meeting is scheduled for **Thursday, May 4, 2017**
 
 You can join the call using the conference details below.
 
