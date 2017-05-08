@@ -30,22 +30,11 @@ Access Code: 579-571-597
 First GoToMeeting? Try a test session: http://help.citrix.com/getready 
 
 ## Upcoming agenda
-  * Pending AIs:
-     * Pradeep to find out whether IBM is doing anything with BigBench
-     * Paul to propose Benchmarking SIG
-  * Hadoop 2.8 feedback
-  * TSC Board request discussion
-  * ODPi.next release planning
-     * Hive 2
-     * Kafka
-     * Bigtop testsuite improvements
-     * ???
-  * Board investment in Bigtop related activities
-  * SIG reports
-     * Security: slow, but steady progress. Need to escalate lack of volunteers for both content creation and content review. At least for content review we need to have more that IBM and HortonWorks volunteers. This is becoming a pressing concern.
+  * YOUR CONTENT GOES HERE
 
 ## Past meeting notes
 
+* [2017-05-04](https://github.com/odpi/specs/wiki/2017-05-04-ODPi-TSC-Meeting-Notes)
 * [2017-04-06](https://github.com/odpi/specs/wiki/2017-04-06-ODPi-TSC-Meeting-Notes)
 * [2017-03-02](https://github.com/odpi/specs/wiki/2017-03-02-ODPi-TSC-Meeting-Notes)
 * [2017-01-30](https://github.com/odpi/specs/wiki/2017-01-30-ODPi-TSC-Meeting-Notes)
