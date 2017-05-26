@@ -29,8 +29,13 @@ Access Code: 579-571-597
 
 First GoToMeeting? Try a test session: http://help.citrix.com/getready 
 
-## Upcoming agenda
-  * YOUR CONTENT GOES HERE
+## Upcoming agenda (for our 6/1 meeting)
+  * ODPi.next release planning
+      * Kafka
+      * Hive 2.0
+      * Improvements to the valdation testsuite
+  * ODPi sponsored projects launch
+  * SIG Champion reports
 
 ## Past meeting notes
 
