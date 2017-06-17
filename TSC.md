@@ -30,15 +30,11 @@ Access Code: 579-571-597
 First GoToMeeting? Try a test session: http://help.citrix.com/getready 
 
 ## Upcoming agenda (for our 6/1 meeting)
-  * ODPi.next release planning
-      * Kafka
-      * Hive 2.0
-      * Improvements to the valdation testsuite
-  * ODPi sponsored projects launch
-  * SIG Champion reports
+  * YOUR SUGGESTED AGENDA GOES HERE
 
 ## Past meeting notes
 
+* [2017-06-01](https://github.com/odpi/specs/wiki/2017-06-01-ODPi-TSC-Meeting-Notes)
 * [2017-05-04](https://github.com/odpi/specs/wiki/2017-05-04-ODPi-TSC-Meeting-Notes)
 * [2017-04-06](https://github.com/odpi/specs/wiki/2017-04-06-ODPi-TSC-Meeting-Notes)
 * [2017-03-02](https://github.com/odpi/specs/wiki/2017-03-02-ODPi-TSC-Meeting-Notes)
