@@ -48,6 +48,6 @@ The ODPi is managed by the Linux Foundation as a part of it's Project program. T
 You can learn more about these groups at the links below.
 
 * [Technical Steering Committee (TSC)](https://github.com/odpi/specs/wiki/TSC)
-* [Special Interest Groups (RT)](https://github.com/odpi/sig-reports/wiki)
+* [Special Interest Groups (SIGs)](https://github.com/odpi/sig-reports/wiki)
 * [Runtime PMC](https://github.com/odpi/specs/wiki/RuntimePMC)
 * [Operations PMC](https://github.com/odpi/specs/wiki/OperationsPMC)
