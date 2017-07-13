@@ -29,7 +29,7 @@ Access Code: 579-571-597
 
 First GoToMeeting? Try a test session: http://help.citrix.com/getready 
 
-## Upcoming agenda (for our 6/1 meeting)
+## Upcoming agenda (for our 8/3 meeting)
   * YOUR SUGGESTED AGENDA GOES HERE
 
 ## Past meeting notes
