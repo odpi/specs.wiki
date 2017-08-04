@@ -29,13 +29,12 @@ Access Code: 579-571-597
 
 First GoToMeeting? Try a test session: http://help.citrix.com/getready 
 
-## Upcoming agenda (for our 8/3 meeting)
-  * ODPi release progress
-  * ODPi sponsored project submissions
-  * SIG Champion reports
+## Upcoming agenda (for our 9/6 meeting)
+* YOUR AGENDA GOES HERE
 
 ## Past meeting notes
 
+* [2017-08-03](https://github.com/odpi/specs/wiki/2017-08-03-ODPi-TSC-Meeting-Notes)
 * [2017-07-13](https://github.com/odpi/specs/wiki/2017-07-13-ODPi-TSC-Meeting-Notes)
 * [2017-06-01](https://github.com/odpi/specs/wiki/2017-06-01-ODPi-TSC-Meeting-Notes)
 * [2017-05-04](https://github.com/odpi/specs/wiki/2017-05-04-ODPi-TSC-Meeting-Notes)
