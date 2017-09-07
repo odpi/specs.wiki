@@ -29,11 +29,6 @@ Access Code: 579-571-597
 
 First GoToMeeting? Try a test session: http://help.citrix.com/getready 
 
-## Upcoming agenda (for our 9/6 meeting)
-* Overview and discussion of board decision to establish Data Governance PMC
-* Discussion of state of next ODPi release.
-* Vote to add Cupid Chan to the TSC
-
 ## Past meeting notes
 
 * [2017-09-07](https://github.com/odpi/specs/wiki/2017-09-07-ODPi-TSC-Meeting-Notes)
