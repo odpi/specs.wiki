@@ -51,3 +51,4 @@ You can learn more about these groups at the links below.
 * [Special Interest Groups (SIGs)](https://github.com/odpi/sig-reports/wiki)
 * [Runtime PMC](https://github.com/odpi/specs/wiki/RuntimePMC)
 * [Operations PMC](https://github.com/odpi/specs/wiki/OperationsPMC)
+* [Data Governance PMC](https://github.com/odpi/specs/wiki/DataGovernancePMC)
