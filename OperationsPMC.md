@@ -1,6 +1,6 @@
 # Operations PMC
 
-As defined in the TSC/RT Charter, the Operations PMC oversees all development of the [Operations specification](https://github.com/odpi/specs/blob/master/ODPi-Operations.md).
+As defined in the TSC Charter, the Operations PMC oversees all development of the [Operations specification](https://github.com/odpi/specs/blob/master/ODPi-Operations.md).
 
 ## Current membership
 * Tim Thorpe (Chair) (IBM)
