@@ -3,7 +3,7 @@
 ## Scope
 
 ## Current membership
-* Mandy Chessell (IBM)
+* Mandy Chessell (IBM) - Chairperson
 * Alan Gates (Hortonworks) 
 * Ferd Scheepers (ING) 
 * Srikanth Venkat (Hortonworks) 
