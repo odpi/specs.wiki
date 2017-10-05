@@ -34,6 +34,7 @@ First GoToMeeting? Try a test session: http://help.citrix.com/getready
 1. Status of governance PMC
 2. Status of Bigtop grants
 3. Status of Runtime PMC
+4. SIG Status
 
 ## Past meeting notes
 
