@@ -8,7 +8,8 @@ As defined in the TSC/RT Charter, the Technical Steering Committee (TSC) oversee
 * Ganesh Raju - Linaro
 * Paul Kent - SAS
 * Raj Desai - IBM
-* Nitin Lamba - Ampool
+* Nitin Lamba
+* Cupid Chan - 4C Decisions
 
 ## Meetings
 
