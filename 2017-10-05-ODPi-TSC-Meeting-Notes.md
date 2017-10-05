@@ -3,6 +3,7 @@
   * Cupid Chan
   * Alan Gates
   * Ganesh Raju
+  * Nitin Lamba
 
 # Agenda:
   * Status of Data Governance PMC
