@@ -15,6 +15,9 @@
 
 ## Meetings
 
+
 ## Past meeting notes
 
+* [2017-10-02](DataGovernancePMC-20171002)
+* [2017-09-22](DataGovernancePMC-20170922)
 * [2017-09-15](DataGovernancePMC-20170915)
