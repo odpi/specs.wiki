@@ -32,7 +32,10 @@ First GoToMeeting? Try a test session: http://help.citrix.com/getready
 
 ## Agenda for 2017-11-02 Meeting
 
-Please let Alan know of items to add.
+Status of Data Governance PMC
+Status of Bigtop grants
+Status of Runtime PMC
+SIG Status
 
 ## Past meeting notes
 
