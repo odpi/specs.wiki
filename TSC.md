@@ -9,7 +9,7 @@ As defined in the TSC/RT Charter, the Technical Steering Committee (TSC) oversee
 * Paul Kent - SAS
 * Raj Desai - IBM
 * Nitin Lamba
-* Cupid Chan - 4C Decisions
+* Cupid Chan - 4C Decision
 
 ## Meetings
 
