@@ -17,29 +17,22 @@ The TSC meets on the first Thursday of each month at 1pm US Pacific Time/4pm US 
 
 You can join the call using the conference details below.
 
-ODPi TSC meeting ( monthly ) 
+ODPi TSC meeting ( monthly )
 
-Please join my meeting from your computer, tablet or smartphone. 
-https://global.gotomeeting.com/join/579571597 
+Please join my meeting from your computer, tablet or smartphone.
+https://global.gotomeeting.com/join/579571597
 
-You can also dial in using your phone. 
-United States (Toll Free): 1 877 309 2070 
-United States: +1 (224) 501-3316 
+You can also dial in using your phone.
+United States (Toll Free): 1 877 309 2070
+United States: +1 (224) 501-3316
 
-Access Code: 579-571-597 
+Access Code: 579-571-597
 
-First GoToMeeting? Try a test session: http://help.citrix.com/getready 
-
-## Agenda for 2017-12-14 Meeting
-
-* Status of Data Governance PMC
-* Status of Bigtop grants
-* Status of Runtime PMC
-  * Discussion of shifting tests to be more informative and compliance to be less binary
-* SIG Status
+First GoToMeeting? Try a test session: http://help.citrix.com/getready
 
 ## Past meeting notes
 
+* [2017-12-14](https://github.com/odpi/specs/wiki/2017-12-14-ODPi-TSC-Meeting-Notes)
 * [2017-11-02](https://github.com/odpi/specs/wiki/2017-11-02-ODPi-TSC-Meeting-Notes)
 * [2017-10-05](https://github.com/odpi/specs/wiki/2017-10-05-ODPi-TSC-Meeting-Notes)
 * [2017-09-07](https://github.com/odpi/specs/wiki/2017-09-07-ODPi-TSC-Meeting-Notes)
