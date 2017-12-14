@@ -30,11 +30,12 @@ Access Code: 579-571-597
 
 First GoToMeeting? Try a test session: http://help.citrix.com/getready 
 
-## Agenda for 2017-11-02 Meeting
+## Agenda for 2017-12-14 Meeting
 
 * Status of Data Governance PMC
 * Status of Bigtop grants
 * Status of Runtime PMC
+  * Discussion of shifting tests to be more informative and compliance to be less binary
 * SIG Status
 
 ## Past meeting notes
