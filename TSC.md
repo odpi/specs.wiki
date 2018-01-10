@@ -4,16 +4,17 @@ As defined in the TSC/RT Charter, the Technical Steering Committee (TSC) oversee
 
 ## Current membership
 
-* Alan Gates - Hortonworks (Chairperson)
-* Ganesh Raju - Linaro
-* Paul Kent - SAS
-* Raj Desai - IBM
-* Nitin Lamba
-* Cupid Chan - 4C Decision
+* Alan Gates (Chairperson)
+* Ganesh Raju
+* Arun Nair
+* Cupid Chan
+* Mandy Chessell
+* Raj D Desai
+* Srikanth Venkat
 
 ## Meetings
 
-The TSC meets on the first Thursday of each month at 1pm US Pacific Time/4pm US Eastern Time. The next meeting is scheduled for **Thursday, May 4, 2017**
+The TSC meets on the first Thursday of each month at 1pm US Pacific Time/4pm US Eastern Time. The next meeting is scheduled for **Thursday, January 10, 2017**
 
 You can join the call using the conference details below.
 
@@ -30,8 +31,13 @@ Access Code: 579-571-597
 
 First GoToMeeting? Try a test session: http://help.citrix.com/getready
 
+## Next meeting agenda ( please provide topics as a PR )
+
+* [2018-01-11](https://github.com/odpi/specs/wiki/2018-01-11-ODPi-TSC-Meeting-Notes)
+
 ## Past meeting notes
 
+<details><summary>2017 Archives</summary><p>
 * [2017-12-14](https://github.com/odpi/specs/wiki/2017-12-14-ODPi-TSC-Meeting-Notes)
 * [2017-11-02](https://github.com/odpi/specs/wiki/2017-11-02-ODPi-TSC-Meeting-Notes)
 * [2017-10-05](https://github.com/odpi/specs/wiki/2017-10-05-ODPi-TSC-Meeting-Notes)
@@ -44,6 +50,8 @@ First GoToMeeting? Try a test session: http://help.citrix.com/getready
 * [2017-03-02](https://github.com/odpi/specs/wiki/2017-03-02-ODPi-TSC-Meeting-Notes)
 * [2017-01-30](https://github.com/odpi/specs/wiki/2017-01-30-ODPi-TSC-Meeting-Notes)
 * [2017-01-12](https://github.com/odpi/specs/wiki/2017-01-12-ODPi-TSC-Meeting-Notes)
+</p></details>
+<details><summary>2016 Archives</summary><p>
 * [2016-11-03](https://github.com/odpi/specs/wiki/2016-11-03-ODPi-TSC-Meeting-Notes)
 * [2016-10-06](tsc_meeting_notes/ODPi%20TSC%20Meeting%20Notes%2020161006.docx)
 * [2016-09-01](https://github.com/odpi/specs/wiki/2016-09-01-ODPi-TSC-Meeting-Notes)
@@ -58,5 +66,8 @@ First GoToMeeting? Try a test session: http://help.citrix.com/getready
 * [2016-02-25](tsc_meeting_notes/ODPi%20TSC%20Meeting%20Notes%2020160225.docx)
 * [2016-01-28](tsc_meeting_notes/ODPi%20TSC%20Meeting%20Notes%2020160128.docx)
 * [2016-01-14](tsc_meeting_notes/ODPi%20TSC%20Meeting%20Notes%2020160114.docx)
+</p></details>
+<details><summary>2015 Archives</summary><p>
 * [2015-12-17](tsc_meeting_notes/ODPi%20TSC%20Meeting%20Notes%2020151217.docx)
 * [2015-12-07](tsc_meeting_notes/ODPi%20TSC%20Meeting%20Notes%2020151207.docx)
+</p></details>
