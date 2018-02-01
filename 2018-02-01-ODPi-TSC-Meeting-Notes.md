@@ -37,3 +37,22 @@ Cupid suggested building some documentation to outline the technical work to be 
 Alan advocated to getting the Runtime PMC back going in light of Hadoop 3 and said he would reach out to Raj to get that effort started back up
 
 Alan indicated that the code developed should primarily be contributed to Apache Atlas, and instead focus work on definitions and usage of the work in ODPi.
+
+Additional notes from Arun:
+
+John: Organised the meeting and gave supporting inputs
+Alan: Spoke on Data Governance
+Runtime testing. Did 3 versions, we need to get the right set of people involved, the applicaition vendors such as SAS.
+Alan will reach out to Raj
+
+Cupid:linux foundatin marketing team will help in Big Data - BI
+- Recruiting the BI Vendor
+- Get on board for few more Vendors
+Cupid: When to send the BI Survey questions
+Alan: Answered the question to why have ODPi from Cupid.
+Cupid said we should create a Diagram about what ODPi is ?
+John : Said use Github
+Arunkumar: Will connect to Tibco and Tableau
+Arunkumar: Pune Linux group http://www.plug.org.in/ is organising
+http://gnunify.in/. I hope to introduce ODPi at the Gnunify.
+John: Sent updated meeting invite
