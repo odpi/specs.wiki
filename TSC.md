@@ -14,28 +14,27 @@ As defined in the TSC/RT Charter, the Technical Steering Committee (TSC) oversee
 
 ## Meetings
 
-The TSC meets on the first Thursday of each month at 1pm US Pacific Time/4pm US Eastern Time. The next meeting is scheduled for **Thursday, January 10, 2017**
+The TSC meets on the first Thursday of each month at 6am US Pacific Time/9am US Eastern Time. The next meeting is scheduled for **Thursday, February 1, 2018**
 
 You can join the call using the conference details below.
 
-ODPi TSC meeting ( monthly )
+Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/150810490
 
-Please join my meeting from your computer, tablet or smartphone.
-https://global.gotomeeting.com/join/579571597
-
-You can also dial in using your phone.
-United States (Toll Free): 1 877 309 2070
-United States: +1 (224) 501-3316
-
-Access Code: 579-571-597
-
-First GoToMeeting? Try a test session: http://help.citrix.com/getready
+Or iPhone one-tap:
+    US: +16465588656,,150810490#  or +16699006833,,150810490#
+Or Telephone:
+    Dial(for higher quality, dial a number based on your current location):
+        US: +1 646 558 8656  or +1 669 900 6833  or +1 855 880 1246 (Toll Free) or +1 877 369 0926 (Toll Free)
+    Meeting ID: 150 810 490
+    International numbers available: https://zoom.us/zoomconference?m=O9vD6eclJNYUeQniXabI926inBLTZ53T
 
 ## Next meeting agenda ( please provide topics as a PR )
 
-* [2018-01-11](https://github.com/odpi/specs/wiki/2018-01-11-ODPi-TSC-Meeting-Notes)
+* [2018-02-01](https://github.com/odpi/specs/wiki/2018-02-01-ODPi-TSC-Meeting-Notes)
 
 ## Past meeting notes
+
+* [2018-01-11](https://github.com/odpi/specs/wiki/2018-01-11-ODPi-TSC-Meeting-Notes)
 
 <details><summary>2017 Archives</summary><p>
 
