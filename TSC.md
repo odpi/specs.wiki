@@ -32,7 +32,6 @@ Or Telephone:
 
 * [2018-03-01](https://github.com/odpi/specs/wiki/2018-03-01-ODPi-TSC-Meeting-Notes)
 
-
 ## Past meeting notes
 
 * [2018-02-01](https://github.com/odpi/specs/wiki/2018-02-01-ODPi-TSC-Meeting-Notes)
