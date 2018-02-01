@@ -14,7 +14,7 @@ As defined in the TSC/RT Charter, the Technical Steering Committee (TSC) oversee
 
 ## Meetings
 
-The TSC meets on the first Thursday of each month at 6am US Pacific Time/9am US Eastern Time. The next meeting is scheduled for **Thursday, February 1, 2018**
+The TSC meets on the first Thursday of each month at 6am US Pacific Time/9am US Eastern Time. The next meeting is scheduled for **Thursday, March 1, 2018**
 
 You can join the call using the conference details below.
 
@@ -30,10 +30,12 @@ Or Telephone:
 
 ## Next meeting agenda ( please provide topics as a PR )
 
-* [2018-02-01](https://github.com/odpi/specs/wiki/2018-02-01-ODPi-TSC-Meeting-Notes)
+* [2018-03-01](https://github.com/odpi/specs/wiki/2018-03-01-ODPi-TSC-Meeting-Notes)
+
 
 ## Past meeting notes
 
+* [2018-02-01](https://github.com/odpi/specs/wiki/2018-02-01-ODPi-TSC-Meeting-Notes)
 * [2018-01-11](https://github.com/odpi/specs/wiki/2018-01-11-ODPi-TSC-Meeting-Notes)
 
 <details><summary>2017 Archives</summary><p>
