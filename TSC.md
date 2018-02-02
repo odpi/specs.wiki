@@ -20,13 +20,12 @@ You can join the call using the conference details below.
 
 Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/150810490
 
-Or iPhone one-tap:
-    US: +16465588656,,150810490#  or +16699006833,,150810490#
-Or Telephone:
-    Dial(for higher quality, dial a number based on your current location):
+* iPhone one-tap: US: +16465588656,,150810490#  or +16699006833,,150810490#
+* Telephone:
+   * Dial (for higher quality, dial a number based on your current location):
         US: +1 646 558 8656  or +1 669 900 6833  or +1 855 880 1246 (Toll Free) or +1 877 369 0926 (Toll Free)
-    Meeting ID: 150 810 490
-    International numbers available: https://zoom.us/zoomconference?m=O9vD6eclJNYUeQniXabI926inBLTZ53T
+   * Meeting ID: 150 810 490
+   * International numbers available: https://zoom.us/zoomconference?m=O9vD6eclJNYUeQniXabI926inBLTZ53T
 
 ## Next meeting agenda ( please provide topics as a PR )
 
