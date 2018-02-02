@@ -2,7 +2,7 @@
 
 As defined in the TSC/RT Charter, the Technical Steering Committee (TSC) oversees all technical work done in the ODPi. It is composed of 7 members elected by the ODPi maintainers for a period of 1 year starting from January 1.
 
-## Current membership
+## Current voting members
 
 * Alan Gates (Chairperson)
 * Ganesh Raju
