@@ -10,6 +10,32 @@ As defined in the TSC/RT Charter, the Runtime PMC oversees all development of th
 * Tim Thorpe (IBM)
 
 ## Meetings
+When:
+Thursday, April 12th, 2018
+1:00pm to 1:30pm
+(GMT-07:00) America/Los Angeles
+Where:
+https://zoom.us/j/521359234
+Organizer:
+Raj D Desai <rddesai@us.ibm.com>
+Details:
+Agenda to follow
+
+Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/521359234
+
+Or iPhone one-tap :
+
+    US: +16465588656,,521359234#  or +16699006833,,521359234# 
+
+Or Telephone:
+
+    Dial(for higher quality, dial a number based on your current location): 
+
+        US: +1 646 558 8656  or +1 669 900 6833  or +1 855 880 1246 (Toll Free) or +1 877 369 0926 (Toll Free)
+
+    Meeting ID: 521 359 234
+
+    International numbers available: https://zoom.us/zoomconference?m=IDQ6mCVy6td7OQkQnyY1gDuqU7TZaCov
 
 ## Past meeting notes
 
