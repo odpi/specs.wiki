@@ -5,10 +5,9 @@ As defined in the TSC/RT Charter, the Runtime PMC oversees all development of th
 ## Current membership
 * Raj Desai, Chair (IBM)
 * Alan Gates (Hortonworks)
-* Clint Edwards (SAS)
-* Cos Boudnick
-* Roman Shaposhnick (Pivotal)
-* Scott Gray (IBM)
+* John Mertic (LF)
+* David Shamlin (SAS)
+* Tim Thorpe (IBM)
 
 ## Meetings
 
