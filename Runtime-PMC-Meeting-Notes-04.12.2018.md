@@ -25,8 +25,8 @@ The bigtop tests artifact that comes out of the bigtop-tests build.gradle is a s
 Test output see what we can do there to have a user friendly report.
 
 Attendees:
-John Mertic (LF)
-Tim Thrope (IBM)
-David (Saas)
-Alan Gates (Hortonworks)
-Raj Desai (IBM)
+* John Mertic (LF) 
+* Tim Thrope (IBM) 
+* David (Saas) 
+* Alan Gates (Hortonworks) 
+* Raj Desai (IBM) 
