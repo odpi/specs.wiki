@@ -23,7 +23,7 @@ Quorum NOT achieved.
 * SIG and PMC updates
  * Runtime PMC
  * Data Governance PMC
- * BI & Data Science SIG - renaming to BI & AI SIG
+ * BI & Data Science SIG - vote on renaming to BI & AI SIG
 * Other business
 
 # AIs
