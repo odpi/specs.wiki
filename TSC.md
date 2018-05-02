@@ -25,14 +25,16 @@ Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/150810490
    * Dial (for higher quality, dial a number based on your current location):
         US: +1 646 558 8656  or +1 669 900 6833  or +1 855 880 1246 (Toll Free) or +1 877 369 0926 (Toll Free)
    * Meeting ID: 150 810 490
-   * International numbers available: https://zoom.us/zoomconference?m=O9vD6eclJNYUeQniXabI926inBLTZ53T
+   * International numbers available: https://zoom.us/zoomconference?m=O9vD6eclJNYUeQniXabI926inBLTZ53TMALL071506
+   *
 
 ## Next meeting agenda ( please provide topics as a PR )
 
-* [2018-05-02](https://github.com/odpi/specs/wiki/2018-05-02-ODPi-TSC-Meeting-Notes)
+* [2018-06-06](https://github.com/odpi/specs/wiki/2018-06-06-ODPi-TSC-Meeting-Notes)
 
 ## Past meeting notes
 
+* [2018-05-02](https://github.com/odpi/specs/wiki/2018-05-02-ODPi-TSC-Meeting-Notes)
 * [2018-04-04](https://github.com/odpi/specs/wiki/2018-04-04-ODPi-TSC-Meeting-Notes)
 * [2018-02-28](https://github.com/odpi/specs/wiki/2018-02-28-ODPi-TSC-Meeting-Notes)
 * [2018-02-01](https://github.com/odpi/specs/wiki/2018-02-01-ODPi-TSC-Meeting-Notes)
