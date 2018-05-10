@@ -17,6 +17,8 @@
   * MapReduce task-level native optimization
   * Support for more than 2 NameNodes.
   * Support for Opportunistic Containers and Distributed Scheduling
+* Deployment Best Practices
+* Where to get the Binaries
 * Build Specifications
   * Version Specifications
   * Patch Specifications
