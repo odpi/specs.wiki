@@ -38,3 +38,7 @@
   * Glossary
 * Appendix A, Hadoop Configuration Values Not Shared
 * Appendix B, Hive Configuration Values to be White Listed
+
+Reference: <br/>
+[Apache Hadoop 3.0.0](https://hadoop.apache.org/docs/r3.0.0/) <br/>
+[Apache Hadoop 3.0.0 release](https://cwiki.apache.org/confluence/display/HADOOP/Hadoop+3.0.0+release) <br/>
