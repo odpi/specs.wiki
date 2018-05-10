@@ -8,15 +8,16 @@
 * Objective
 * Technical Context
 * Specification Format
-* Upgrade Hadoop v2.x.y to Hadoop v3.0.0 Considerations and Major Changes
+* Upgrade Hadoop v2.x.y to Hadoop v3.0.0 Considerations 
   * Minimum required Java version increased from Java 7 to Java 8
-  * Erasure coding
   * YARN Timeline Service v.2 (should be used only in a test capacity)
   * Shell script rewrite
-  * Shaded client jars
-  * MapReduce task-level native optimization
+* New Features You Might Find Useful
+  * Erasure coding
   * Support for more than 2 NameNodes.
   * Support for Opportunistic Containers and Distributed Scheduling
+  * MapReduce task-level native optimization
+  * Shaded client jars
 * Deployment Best Practices
 * Where to get the Binaries
 * Build Specifications
