@@ -41,7 +41,7 @@ The source code approach is not followed in the same way for Hive.  Instead a se
 
 Specification Format
 ====================
-The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be interpreted as described in RFC 2119.
+The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be interpreted as described in [RFC 2119](https://tools.ietf.org/html/rfc2119).
 
 Each entry will have a designation (free text in square brackets) in order to pinpoint which parts of the specification are in violation during certification.
 
