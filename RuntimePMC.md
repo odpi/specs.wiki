@@ -3,6 +3,7 @@
 As defined in the TSC/RT Charter, the Runtime PMC oversees all development of the [Runtime specification](https://github.com/odpi/specs/blob/master/ODPi-Runtime.md).
 
 https://github.com/odpi/specs/wiki/ODPi-Runtime-v3-Outline
+https://github.com/odpi/specs/wiki/ODPi-Runtime-v3-Draft
 
 ## Current membership
 * Raj Desai, Chair (IBM)
