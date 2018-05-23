@@ -18,6 +18,7 @@
   * Support for Opportunistic Containers and Distributed Scheduling
   * MapReduce task-level native optimization
   * Shaded client jars
+  * Ozone - S3-compatible API storage (Hadoop v3.2)
 * Deployment Best Practices
 * Where to get the Binaries
 * Build Specifications
