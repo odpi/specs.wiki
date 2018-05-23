@@ -51,15 +51,30 @@ Upgrade Hadoop v2.x.y to Hadoop v3.0.0 Considerations
 ====================
 A list of important upgrade considerations are listed below in this section.
 
-Minimum required Java version increased from Java 7 to Java 8
------------------------------
+### Minimum required Java version increased from Java 7 to Java 8
+All Hadoop JARs are now compiled targeting a runtime version of Java 8. Users still using Java 7 or below must upgrade to Java 8.
 
-YARN Timeline Service v.2
------------------------------
+### YARN Timeline Service v.2
 
-Shell Script Rewrite
------------------------------
+
+### Shell Script Rewrite
 
 
 New Features You Might Find Useful
 ====================
+
+### Erasure coding
+
+### Support for more than 2 NameNodes.
+
+### Support for Opportunistic Containers and Distributed Scheduling
+
+### MapReduce task-level native optimization
+
+### Shaded client jars
+
+### Ozone - An Object Store in HDFS (Hadoop v3.2)
+
+### GPUs supported as a first-class resource type (Hadoop v3.1)
+
+### YARN support for Docker containers (Hadoop v3.1)
