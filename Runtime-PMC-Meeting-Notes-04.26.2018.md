@@ -33,8 +33,8 @@ Questions
 
 Attendees:
 
-David (Saas)
-Alan Gates (Hortonworks)
-Raj Desai (IBM)
-Ganesh Raju (Linaro)
+* David (Saas)
+* Alan Gates (Hortonworks)
+* Raj Desai (IBM)
+* Ganesh Raju (Linaro)
 
