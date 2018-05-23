@@ -3,8 +3,8 @@
   * Apache Hadoop® 3.0, including all maintenance releases.
   * Apache Hadoop® 3.0, compatible filesystems (HCFS).
   * Apache Hive™ 3.0
-  * Apache Spark™ ?
-  * Apache Ranger™ ?
+  * Apache Spark™ 2.2
+  * Apache Ranger™ 1.0
 * Objective
 * Technical Context
 * Specification Format
