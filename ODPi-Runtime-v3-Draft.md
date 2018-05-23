@@ -38,3 +38,11 @@ At this time the ODPi Runtime Specification is strongly based on the exact behav
 The Hadoop implementation leaves many degrees of freedom in how Hadoop is deployed and configured--and also how it is used (e.g., nothing stops Applications from calling private interfaces). These degrees of freedom can interfere with the objectives of the ODPi Runtime Specification. The goal of this spec is to close enough of those freedoms to achieve those objectives.
 
 The source code approach is not followed in the same way for Hive.  Instead a set of interfaces that are deemed to be important for applications and users are specified to be fully compatible with Hive 3.0.
+
+Specification Format
+====================
+The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be interpreted as described in RFC 2119.
+
+Each entry will have a designation (free text in square brackets) in order to pinpoint which parts of the specification are in violation during certification.
+
+The designation [TEST_ENVIRONMENT] is reserved for entries that are defining constraints on the environment in which Platforms are expected to run. The output of the reference implementation validation testsuite is expected to capture enough information to identify whether the test execution environment conforms to the specification.
