@@ -48,3 +48,16 @@ Each entry will have a designation (free text in square brackets) in order to pi
 The designation [TEST_ENVIRONMENT] is reserved for entries that are defining constraints on the environment in which Platforms are expected to run. The output of the reference implementation validation testsuite is expected to capture enough information to identify whether the test execution environment conforms to the specification.
 
 Upgrade Hadoop v2.x.y to Hadoop v3.0.0 Considerations
+====================
+Minimum required Java version increased from Java 7 to Java 8
+-----------------------------
+
+YARN Timeline Service v.2
+-----------------------------
+
+Shell Script Rewrite
+-----------------------------
+
+
+New Features You Might Find Useful
+====================
