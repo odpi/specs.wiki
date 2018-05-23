@@ -1,0 +1,40 @@
+ODPi Runtime Specification: 3.0
+
+Status: Draft
+
+---
+
+Abstract
+========
+
+Specifications covering Platforms based upon Apache Hadoop, Apache Hive, Apache Spark and Apache Ranger. Compatibility guidelines for Applications running on Platforms.
+
+Included Projects
+=================
+This specification covers:
+  * Apache Hadoop® 3.0, including all maintenance releases.
+  * Apache Hadoop® 3.0, compatible filesystems (HCFS).
+  * Apache Hive™ 3.0
+  * Apache Spark™ 2.2
+  * Apache Ranger™ 1.0
+
+Objective
+=========
+The goals of the ODPi Runtime Specification are:
+
+1.  **For End-Users:** Ability to run any Applications on any Platform and have it work.
+
+2.  **For Software Vendors :** Compatibility guidelines that enable them to ensure thier Applications are interoperable across any Platform.
+
+3.  **For Platform Vendors:** Compliance guidelines that enable Applications to run successfully on their Platform. But the guidelines must allow Platform Vendors to patch their End-Users in an expeditious manner, to deal with emergencies.
+
+The methodology used in ODPi Runtime Specification is defining the interface(s) between Services on an Platform (such as HDFS) and Applications that achieves the above goals. These interface(s) in turn can be used by Software Vendors to properly build their software, and will be used as the basis of a compliance test suite that can be used by Platform Vendors to test compliance.
+
+Technical Context
+=================
+
+At this time the ODPi Runtime Specification is strongly based on the exact behaviour of the underlying Apache projects.  Part of compliance is specified as shipping a Platform built from a specific line of Hadoop, namely 3.0.  It is expected that the Hadoop version the spec is based on will evolve as both Hadoop and this specification evolve.
+
+The Hadoop implementation leaves many degrees of freedom in how Hadoop is deployed and configured--and also how it is used (e.g., nothing stops Applications from calling private interfaces). These degrees of freedom can interfere with the objectives of the ODPi Runtime Specification. The goal of this spec is to close enough of those freedoms to achieve those objectives.
+
+The source code approach is not followed in the same way for Hive.  Instead a set of interfaces that are deemed to be important for applications and users are specified to be fully compatible with Hive 3.0.
