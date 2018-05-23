@@ -49,6 +49,8 @@ The designation [TEST_ENVIRONMENT] is reserved for entries that are defining con
 
 Upgrade Hadoop v2.x.y to Hadoop v3.0.0 Considerations
 ====================
+A list of important upgrade considerations are listed below in this section.
+
 Minimum required Java version increased from Java 7 to Java 8
 -----------------------------
 
