@@ -14,7 +14,7 @@ As defined in the TSC/RT Charter, the Technical Steering Committee (TSC) oversee
 
 ## Meetings
 
-The TSC meets on the first Wednesday of each month at 6am US Pacific Time/9am US Eastern Time. The next meeting is scheduled for **Wednesday, May 2, 2018**
+The TSC meets on the first Wednesday of each month at 6am US Pacific Time/9am US Eastern Time. The next meeting is scheduled for **Wednesday, June 6, 2018**
 
 You can join the call using the conference details below.
 
@@ -26,7 +26,6 @@ Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/150810490
         US: +1 646 558 8656  or +1 669 900 6833  or +1 855 880 1246 (Toll Free) or +1 877 369 0926 (Toll Free)
    * Meeting ID: 150 810 490
    * International numbers available: https://zoom.us/zoomconference?m=O9vD6eclJNYUeQniXabI926inBLTZ53TMALL071506
-   *
 
 ## Next meeting agenda ( please provide topics as a PR )
 
