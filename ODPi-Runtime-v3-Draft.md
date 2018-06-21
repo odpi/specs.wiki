@@ -86,6 +86,7 @@ MapReduce has introduced a performance enhancement which is a native implementat
 
 How To Upgrade from Hadoop v2 to v3
 ====================
+### Environment variables changes during upgrade
 
 Challenges
 ====================
