@@ -68,7 +68,7 @@ New Features You Might Find Useful
 Erasure Coding has been created to reduce the overhead in storage space as well as other hardware resources.  It provides the same level of fault-tolerance but takes up much less storage.  The storage overhead is no more than 50% and has depreciated the replication factor since it is always 1.
 
 ### Support for more than 2 NameNodes.
-In order to achieve a higher degree of fault-tolerance support has been introduced to have more than 2 NameNodes. The [documentation](https://hadoop.apache.org/docs/r3.0.0/hadoop-project-dist/hadoop-hdfs/HDFSHighAvailabilityWithQJM.html#Configuration_details) has been updated on how to configure more than two.  Three NameNodes is recommended and it is suggested to not exceed five.
+In order to achieve a higher degree of fault-tolerance support has been introduced to have more than 2 NameNodes. The [documentation](https://hadoop.apache.org/docs/r3.0.0/hadoop-project-dist/hadoop-hdfs/HDFSHighAvailabilityWithQJM.html#Configuration_details) has been updated on how to configure more than two.  Three NameNodes is recommended and it is suggested to not exceed five due to communication overhead.
 
 ### Support for Opportunistic Containers and Distributed Scheduling
 
