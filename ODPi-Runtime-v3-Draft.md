@@ -74,6 +74,7 @@ In order to achieve a higher degree of fault-tolerance support has been introduc
 Opportunistic containers were created to improve cluster resource utilization to increase task throughput.  With YARN containers they would only get scheduled if there were unallocated resources but when opportunistic containers they can be dispatched even if their execution cannot start immediately.  This is best for workloads that include relatively short tasks in the order of seconds.
 
 ### MapReduce task-level native optimization
+MapReduce has introduced a performance enhancement which is a native implementation of the map output collector catered toward shuffle-intensize jobs that can provide a decrease in runtime speeds up to 30%.  
 
 ### Shaded client jars
 
