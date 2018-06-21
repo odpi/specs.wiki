@@ -41,6 +41,7 @@ Or Telephone:
     International numbers available: https://zoom.us/zoomconference?m=IDQ6mCVy6td7OQkQnyY1gDuqU7TZaCov
 
 ## Past meeting notes
+* [06-21-2018](https://github.com/odpi/specs/wiki/Runtime-PMC-Meeting-Notes-06.21.2018)
 * [04-26-2018](https://github.com/odpi/specs/wiki/Runtime-PMC-Meeting-Notes-04.26.2018)
 * [04-12-2018](https://github.com/odpi/specs/wiki/Runtime-PMC-Meeting-Notes-04.12.2018)
 * [03-29-2018](https://github.com/odpi/specs/wiki/Runtime-PMC-Meeting-Notes-03.29.2018)
