@@ -5,6 +5,7 @@
   * Apache Hive™ 3.0
   * Apache Spark™ 2.2
   * Apache Ranger™ 1.0
+  * Apache Atlas™ 1.0.0
 * Objective
 * Technical Context
 * Specification Format
