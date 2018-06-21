@@ -21,6 +21,7 @@
   * Ozone - S3-compatible API storage (Hadoop v3.2)
   * GPUs supported as a first-class resource type (Hadoop v3.1)
   * YARN support for Docker containers (Hadoop v3.1)
+* Challenges
 * Deployment Best Practices
 * Where to get the Binaries
 * Build Specifications
