@@ -17,6 +17,7 @@ This specification covers:
   * Apache Hive™ 3.0
   * Apache Spark™ 2.2
   * Apache Ranger™ 1.0
+  * Apache Atlas™ 1.0.0 
 
 Objective
 =========
@@ -55,10 +56,10 @@ A list of important upgrade considerations are listed below in this section.
 All Hadoop JARs are now compiled targeting a runtime version of Java 8. Users still using Java 7 or below must upgrade to Java 8.
 
 ### YARN Timeline Service v.2
-
+The YARN timeline service v.2 should only be used in a test capacity.  It addresses two major challenges: improving scalability and reliability of Timeline Service, and enhancing usability by introducing flows and aggregation. It is provided for users and developers to test and provide feedback.
 
 ### Shell Script Rewrite
-
+The Hadoop shell scripts have been rewritten to fix bugs.  Some of the changes made may break existing installations. The incompatible changes are documented in the release notes and one can find more details [here](https://issues.apache.org/jira/browse/HADOOP-9902).
 
 New Features You Might Find Useful
 ====================
