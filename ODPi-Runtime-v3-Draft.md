@@ -17,6 +17,7 @@ This specification covers:
   * Apache Hive™ 3.0
   * Apache Spark™ 2.2
   * Apache Ranger™ 1.0
+  * Apache Atlas™ 1.0.0 
 
 Objective
 =========
@@ -55,21 +56,25 @@ A list of important upgrade considerations are listed below in this section.
 All Hadoop JARs are now compiled targeting a runtime version of Java 8. Users still using Java 7 or below must upgrade to Java 8.
 
 ### YARN Timeline Service v.2
-
+The YARN timeline service v.2 should only be used in a test capacity.  It addresses two major challenges: improving scalability and reliability of Timeline Service, and enhancing usability by introducing flows and aggregation. It is provided for users and developers to test and provide feedback.
 
 ### Shell Script Rewrite
-
+The Hadoop shell scripts have been rewritten to fix bugs.  Some of the changes made may break existing installations. The incompatible changes are documented in the release notes and one can find more details [here](https://issues.apache.org/jira/browse/HADOOP-9902).
 
 New Features You Might Find Useful
 ====================
 
-### Erasure coding
+### Erasure Coding
+Erasure Coding has been created to reduce the overhead in storage space as well as other hardware resources.  It provides the same level of fault-tolerance but takes up much less storage.  The storage overhead is no more than 50% and has depreciated the replication factor since it is always 1.
 
 ### Support for more than 2 NameNodes.
+In order to achieve a higher degree of fault-tolerance support has been introduced to have more than 2 NameNodes. The [documentation](https://hadoop.apache.org/docs/r3.0.0/hadoop-project-dist/hadoop-hdfs/HDFSHighAvailabilityWithQJM.html#Configuration_details) has been updated on how to configure more than two.  Three NameNodes is recommended and it is suggested to not exceed five due to communication overhead.
 
 ### Support for Opportunistic Containers and Distributed Scheduling
+Opportunistic containers were created to improve cluster resource utilization to increase task throughput.  With YARN containers they would only get scheduled if there were unallocated resources but when opportunistic containers they can be dispatched even if their execution cannot start immediately.  This is best for workloads that include relatively short tasks in the order of seconds.
 
 ### MapReduce task-level native optimization
+MapReduce has introduced a performance enhancement which is a native implementation of the map output collector catered toward shuffle-intensize jobs that can provide a decrease in runtime speeds up to 30%.  
 
 ### Shaded client jars
 
@@ -78,3 +83,17 @@ New Features You Might Find Useful
 ### GPUs supported as a first-class resource type (Hadoop v3.1)
 
 ### YARN support for Docker containers (Hadoop v3.1)
+
+How To Upgrade from Hadoop v2 to v3
+====================
+### Environment variables changes during upgrade
+
+Challenges
+====================
+When upgrading to Hive 3.0 with ACID tables there are API changes, deprecated code, and package name changes so in order to build dependent code changes would need to be done in order to get a successful build.
+
+Deployment Best Practices
+====================
+
+Where to get the Binaries
+====================
