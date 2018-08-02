@@ -1,4 +1,4 @@
-Welcome to the ODPi wiki! Here you can learn more about the project, what we release, and how to contribute.
+Welcome to the ODPi Runtime Spec wiki! Here you can learn more about the project, what we release, and how to contribute.
 
 # What is ODPi?
 
@@ -43,12 +43,9 @@ Also, join our slack channel at https://slack.odpi.org.
 
 # Governance
 
-The ODPi is managed by the Linux Foundation as a part of it's Project program. The technical community is led by a 7 person Technical Steering Committee. There are additionally PMCs dedicated to the Operations and Runtime spec for guiding it's development.
+The ODPi techincal community is governed by a community elected [Technical Steering Committee (TSC)](https://github.com/odpi/tsc) who provides oversight and guidance to the various projects hosted by ODPi.
 
-You can learn more about these groups at the links below.
+You can learn more about the projects managing the ODPi specs below:
 
-* [Technical Steering Committee (TSC)](https://github.com/odpi/specs/wiki/TSC)
-* [Special Interest Groups (SIGs)](https://github.com/odpi/sig-reports/wiki)
-* [Runtime PMC](https://github.com/odpi/specs/wiki/RuntimePMC)
-* [Operations PMC](https://github.com/odpi/specs/wiki/OperationsPMC)
-* [Data Governance PMC](https://github.com/odpi/specs/wiki/DataGovernancePMC)
+* [ODPi Runtime](https://github.com/odpi/specs/wiki/RuntimePMC)
+* [ODPi Operations](https://github.com/odpi/specs/wiki/OperationsPMC)
