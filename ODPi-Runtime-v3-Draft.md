@@ -90,7 +90,9 @@ How To Upgrade from Hadoop v2 to v3
 
 Challenges
 ====================
-When upgrading to Hive 3.0 with ACID tables there are API changes, deprecated code, and package name changes so in order to build dependent code changes would need to be done in order to get a successful build.
+From an ISV perspective that have dependent build code, when upgrading to HDP v3 one may face some challenges in order to get a successful build. 
+* Dependent jar version   
+  to Hive 3.0 with ACID tables there are API changes, deprecated code, and package name changes so in order to build dependent code changes would need to be done in order to get a successful build.
 
 Deployment Best Practices
 ====================
