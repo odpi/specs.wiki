@@ -1,3 +1,5 @@
+#  NOTICE: ODPi Runtime and ODPi Operations projects are currently in [Emeritus status](https://github.com/openmainframeproject/tsc/blob/master/process/project_stages.md#emeritus-stage) at ODPi. If you are interested in leading this work, please reach out to the [odpi-technical email list](mailto:odpi-technical@lists.odpi.org)
+
 Welcome to the ODPi Runtime Spec wiki! Here you can learn more about the project, what we release, and how to contribute.
 
 # What is ODPi?
@@ -12,7 +14,7 @@ Each Approved Software Platform Release from ODPi has the following:
   * [Runtime spec](https://github.com/odpi/specs/wiki/ODPi-Runtime-Spec)
   * [Operations spec](https://github.com/odpi/specs/wiki/ODPi-Operations-Spec)
 * [Testing harness](http://repo.odpi.org/ODPi/latest/acceptance-tests/) for Hadoop distros to use for validating compliance
-* [Binary artifacts for the ODPi reference implementation](http://repo.odpi.org/ODPi/1.0) and [toolset for building an ODPi reference implimentation](https://github.com/odpi/specs/wiki/Build-ODPi-Compliant-Testing-Sandbox) for application vendors to test against.
+* [Binary artifacts for the ODPi reference implementation](http://repo.odpi.org/ODPi/1.0) and [toolset for building an ODPi reference implementation](https://github.com/odpi/specs/wiki/Build-ODPi-Compliant-Testing-Sandbox) for application vendors to test against.
 
 We have a defined [release process and schedule](https://github.com/odpi/specs/wiki/ReleaseStatus), and [publish all our assets publicly](http://repo.odpi.org/repository/ODPi/) for anyone to use.
 
@@ -37,7 +39,7 @@ Last, but definitely not least, ODPi has corporate sponsorship opportunities ava
 
 You can join the conversation by subscribing to the mailing list at:
 
-https://lists.odpi.org/mailman3/lists/odpi-technical.lists.odpi.org/
+https://lists.odpi.org/g/odpi-technical
 
 Also, join our slack channel at https://slack.odpi.org.
 
